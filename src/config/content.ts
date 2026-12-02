@@ -572,6 +572,14 @@ export const content: SiteContent = {
     ],
     items: [
       {
+        title: "Voice Profile Onboarding",
+        description:
+          "An R&D experiment in voice-first onboarding. New users talk for about two minutes with an ElevenLabs voice agent, Claude turns the conversation into a structured profile with structured outputs, and a fixed LLM workflow plus Google Places (5-mile radius) suggests up to 25 location-aware providers: landlord, utilities, healthcare, supermarkets and restaurants. An A/B test compares a single voice recording against the guided agent conversation; the guided flow cut call length from 5.5 to 2.0 minutes and voice cost per user from $0.53 to $0.16 (-70%). Architecture is documented with Mermaid diagrams. Not deployed, since it needs your own API keys.",
+        tags: ["AI", "Next.js 16", "React 19", "TypeScript", "TailwindCSS", "Claude", "ElevenLabs", "Google Maps", "PostgreSQL", "Drizzle", "Better Auth"],
+        kind: "fullstack",
+        repoUrl: "https://github.com/gusanchefullstack/voice-profile-onboarding",
+      },
+      {
         title: "EnglishChunks.guru — Daily English Speaking Coach",
         description:
           "\"Real English. Ready when you need it.\" A 12-minute daily speaking coach for English learners built around chunks, the ready-made phrases native speakers use. Each day brings one chunk at your level (A1–C2): hear it with three examples, record yourself twice for a 0–100 score with a tip on the exact sounds to fix, write three sentences that come back polished, then read them aloud. Pronunciation is scored by self-hosted open models on a DigitalOcean Droplet (Silero VAD, NVIDIA Parakeet, wav2vec2 phoneme alignment), so recordings never reach a third-party API and are deleted once scored. Gemma 4 writes the feedback, gpt-oss-20b audits every library chunk, and ElevenLabs voices the audio. Includes streaks, progress charts, an admin moderation queue, Stripe plans and WCAG 2.2 AA axe checks. Built spec-first with GitHub Spec Kit.",
