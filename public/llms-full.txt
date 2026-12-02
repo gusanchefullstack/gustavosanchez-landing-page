@@ -114,9 +114,18 @@ A currency converter and market research interface with live central-bank rates,
 
 Labels: spec-driven development (SDD).
 
+### Voice Profile Onboarding
+
+Repository: https://github.com/gusanchefullstack/voice-profile-onboarding
+
+An R&D experiment in voice-first onboarding. A new user types a few details, then talks for about two minutes with an ElevenLabs voice agent. Claude turns the conversation into a structured profile (household, housing, transport, routines, subscriptions), and a fixed LLM workflow with Google Places (5-mile radius) suggests up to 25 providers grouped by priority: landlord, utilities, healthcare, supermarkets, restaurants and entertainment. An A/B setup compares a single voice recording with the guided conversation. Measuring the voice bill showed per-minute charges dominated, so narrowing the agent to five topics with automatic hang-up and a smaller model cut call length from 5.5 to 2.0 minutes and voice cost per user from $0.53 to $0.16 (-70%). Built with Next.js 16, TypeScript, Claude, ElevenLabs, Google Maps Platform, Neon Postgres, Drizzle and Better Auth. Source only; not deployed.
+
+Status: in progress.
+
+Labels: AI features.
+
 ## Additional project catalog
 
-- [Voice Profile Onboarding](https://github.com/gusanchefullstack/voice-profile-onboarding): R&D experiment in voice-first onboarding with Next.js 16, an ElevenLabs voice agent and Claude structured outputs. A two-minute conversation becomes a structured profile, and a fixed LLM workflow plus Google Places suggests up to 25 nearby providers (landlord, utilities, healthcare, supermarkets, restaurants). Optimizing the voice agent cut voice cost per user from $0.53 to $0.16 (-70%). Source only; not deployed.
 - [GitHub User Search App](https://fsdev-github-user-search-app.vercel.app): React and TypeScript GitHub profile search with responsive themes and tested error states.
 - [Advice Generator App](https://fsdev-advice-generator-app.vercel.app): A spec-driven React application powered by the Advice Slip API.
 - [Bookmark Manager App](https://fsdev-bookmark-manager-frontend.vercel.app): Full-stack bookmark management with accounts, JWT authentication, tagging, search, archive, and pinning.

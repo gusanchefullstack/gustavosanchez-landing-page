@@ -138,7 +138,8 @@ export interface CaseStudy {
   ai?: boolean;
   /** Still being built — renders an "In progress" badge next to the descriptor */
   inProgress?: boolean;
-  liveUrl: string;
+  /** Omit when the project isn't deployed; the "Visit product" link is then hidden */
+  liveUrl?: string;
   repoUrl: string;
 }
 
@@ -305,7 +306,7 @@ export const content: SiteContent = {
 
   caseStudies: {
     subtitle: "Selected proof",
-    title: "Three products. Three kinds of engineering judgment.",
+    title: "Four products. Four kinds of engineering judgment.",
     description:
       "Not a gallery of screenshots. These are short case studies about the tradeoffs, systems and verification behind production-minded software.",
     items: [
@@ -382,6 +383,30 @@ export const content: SiteContent = {
         sdd: true,
         liveUrl: "https://fsdev-foreign-exchange-checker.vercel.app",
         repoUrl: "https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker",
+      },
+      {
+        number: "04",
+        name: "Voice Profile Onboarding",
+        descriptor: "Voice AI onboarding experiment",
+        thesis:
+          "A two-minute conversation instead of a long form, turned into a structured profile and providers worth adding.",
+        image: "/projects/voice-profile-onboarding.png",
+        imageAlt: "Voice Profile Onboarding suggestions page with provider logos, grouped into home and utilities",
+        challenge:
+          "Build a useful household profile without a long form, and keep a real-time voice agent cheap enough to run for every new user.",
+        approach:
+          "An ElevenLabs voice agent handles only the open-ended questions. Claude turns the transcript into a structured profile, then a fixed workflow (Claude plans, Google Places searches within 5 miles, Claude ranks) suggests the landlord, utilities, healthcare and nearby merchants. An A/B setup compares a single recording with the guided conversation.",
+        outcome:
+          "Measuring the voice bill showed per-minute charges dominated, so the agent was narrowed to five topics with automatic hang-up and a smaller model. That cut voice cost per user by 70% while keeping profiles complete.",
+        proof: [
+          { value: "−70%", label: "voice cost per user ($0.53 → $0.16)" },
+          { value: "2.0 min", label: "average call, down from 5.5" },
+          { value: "25", label: "location-aware suggestions per user" },
+        ],
+        tags: ["Next.js 16", "TypeScript", "Claude", "ElevenLabs", "Google Maps", "PostgreSQL"],
+        ai: true,
+        inProgress: true,
+        repoUrl: "https://github.com/gusanchefullstack/voice-profile-onboarding",
       },
     ],
   },

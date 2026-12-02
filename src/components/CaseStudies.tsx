@@ -18,7 +18,9 @@ export function CaseStudies() {
         {items.map((study) => (
           <article className="case-study" key={study.name}>
             <div className="case-study__visual">
-              <span className="case-study__number">{study.number} / 03</span>
+              <span className="case-study__number">
+                {study.number} / {String(items.length).padStart(2, "0")}
+              </span>
               <img
                 className="case-study__image"
                 src={study.image}
@@ -73,9 +75,11 @@ export function CaseStudies() {
               </ul>
 
               <div className="case-study__links">
-                <a href={study.liveUrl} target="_blank" rel="noopener">
-                  <LiveDemoIcon size={15} aria-hidden="true" /> Visit product
-                </a>
+                {study.liveUrl ? (
+                  <a href={study.liveUrl} target="_blank" rel="noopener">
+                    <LiveDemoIcon size={15} aria-hidden="true" /> Visit product
+                  </a>
+                ) : null}
                 <a href={study.repoUrl} target="_blank" rel="noopener">
                   <SourceCodeIcon size={15} aria-hidden="true" /> View source
                 </a>
