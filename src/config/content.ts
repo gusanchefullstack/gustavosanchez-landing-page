@@ -391,7 +391,7 @@ export const content: SiteContent = {
         thesis:
           "A two-minute conversation instead of a long form, turned into a structured profile and providers worth adding.",
         image: "/projects/voice-profile-onboarding.png",
-        imageAlt: "Voice Profile Onboarding suggestions page with provider logos, grouped into home and utilities",
+        imageAlt: "Voice Profile Onboarding voice guide listening: a green audio sphere and the guide's first question",
         challenge:
           "Build a useful household profile without a long form, and keep a real-time voice agent cheap enough to run for every new user.",
         approach:
