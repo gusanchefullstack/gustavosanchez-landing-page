@@ -118,7 +118,7 @@ Labels: spec-driven development (SDD).
 
 Repository: https://github.com/gusanchefullstack/voice-profile-onboarding
 
-An R&D experiment in voice-first onboarding. A new user types a few details, then talks for about two minutes with an ElevenLabs voice agent. Claude turns the conversation into a structured profile (household, housing, transport, routines, subscriptions), and a fixed LLM workflow with Google Places (5-mile radius) suggests up to 25 providers grouped by priority: landlord, utilities, healthcare, supermarkets, restaurants and entertainment. An A/B setup compares a single voice recording with the guided conversation. Measuring the voice bill showed per-minute charges dominated, so narrowing the agent to five topics with automatic hang-up and a smaller model cut call length from 5.5 to 2.0 minutes and voice cost per user from $0.53 to $0.16 (-70%). Built with Next.js 16, TypeScript, Claude, ElevenLabs, Google Maps Platform, Neon Postgres, Drizzle and Better Auth. Source only; not deployed.
+An R&D experiment in voice-first onboarding. A new user types a few details, then talks for about two minutes with an ElevenLabs voice agent. Claude turns the conversation into a structured profile (household, housing, transport, routines, subscriptions), and a fixed LLM workflow with Google Places (5-mile radius) suggests up to 25 providers grouped by priority: landlord, utilities, healthcare, supermarkets, restaurants and entertainment. An A/B setup compares a single voice recording with the guided conversation. Measuring the voice bill showed per-minute charges dominated, so narrowing the agent to five topics with automatic hang-up and a smaller model cut call length from 5.5 to 2.0 minutes and voice cost per user from $0.53 to $0.16 (-70%). Built with Next.js 16, TypeScript, Claude, ElevenLabs, Google Maps Platform, Neon Postgres, Drizzle and Better Auth. Source only; not deployed. Tutorial: https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1
 
 Status: in progress.
 
@@ -149,6 +149,7 @@ Project source repositories are available from Gustavo's GitHub profile: https:/
 
 ## Writing
 
+- [Voice Profile Onboarding — replace a signup form with a two-minute voice chat, and cut its cost by 70%](https://dev.to/gusanchedev/voice-profile-onboarding-replace-a-signup-form-with-a-two-minute-voice-chat-and-cut-its-cost-by-30h1)
 - [EnglishChunks.guru — speak real English, one chunk a day, scored by open-source AI](https://dev.to/gusanchedev/englishchunksguru-speak-real-english-one-chunk-a-day-scored-by-open-source-ai-5f93)
 - [I Built My Wife a Patient English Idiom Coach That Runs on Our Laptop](https://dev.to/gusanchedev/i-built-my-wife-a-patient-english-idiom-coach-that-runs-on-our-laptop-2m0h)
 - [My learning path to software engineer](https://dev.to/gusanchedev/my-learning-path-to-software-engineer-2lb)
