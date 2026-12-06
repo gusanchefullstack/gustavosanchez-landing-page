@@ -17,7 +17,7 @@ The portfolio of Gustavo Sanchez, full-stack AI engineer — live at **[gustavos
 | **Experience** (`#experience`) | Software engineering, enterprise GTM leadership and telecom engineering timeline |
 | **Social** (`#social`) | LinkedIn, X, Master.dev, Bluesky, GitHub, Frontend Mentor and DEV, with monochrome icons |
 | **Contact** (`#contact`) | Contact form (Formspree) with email, location and availability |
-| **Résumé dock** | Always-available link to the one-page PDF résumé |
+| **Résumé dock** | Always-available link to the PDF résumé |
 
 ## Tech stack
 
@@ -53,7 +53,7 @@ npm run preview
 ```
 ├── public/
 │   ├── Me.jpg                     # Profile photo (cropped to a duotone avatar in CSS)
-│   ├── Gustavo-Sanchez-Resume.pdf # One-page résumé
+│   ├── Gustavo-Sanchez-Resume.pdf # Résumé (printed from resume/*.html)
 │   ├── resume.md                  # Text version of the résumé for agents and LLMs
 │   ├── llms.txt / llms-full.txt   # LLM-readable site summaries
 │   ├── robots.txt / sitemap.xml
@@ -129,7 +129,7 @@ The palette is defined by two colours at the top of `src/style.css`; every other
 Change `--mist` / `--ink` to re-skin the whole site, and add any new token to **both** theme blocks. Re-check text contrast afterwards: `--color-muted` is tuned to stay above 4.8:1 on every surface. The theme follows the visitor's OS setting until they use the toggle, after which the choice is remembered in `localStorage`.
 
 ### Update the résumé
-Copy the new one-page PDF over `public/Gustavo-Sanchez-Resume.pdf`, then mirror its wording in `public/resume.md` and `resume/Gustavo-Sanchez-Resume.html`. The HTML can also be printed to PDF through the dev server (Letter, margins "Default", headers/footers off) as a fallback. Bump the résumé `<lastmod>` dates in `public/sitemap.xml`.
+Update `resume/Gustavo-Sanchez-Resume.html` (no phone or email), print it to `public/Gustavo-Sanchez-Resume.pdf` (Letter, margins "Default", headers/footers off, or Playwright `page.pdf`), and mirror its wording in `public/resume.md`. Bump the résumé `<lastmod>` dates in `public/sitemap.xml`.
 
 ### Add a new section
 1. Create `src/components/NewSection.tsx` as a React component
