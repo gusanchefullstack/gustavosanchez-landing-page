@@ -32,6 +32,12 @@ Full-stack software engineer who builds and ships AI products with Next.js, Reac
 - Designed a privacy-first speech pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2, Gemma): 0 recordings sent to third-party AI APIs.
 - Automated AI content audits with open models, plus human review in an admin moderation queue.
 
+### IdiomsMasterGirl — local-first AI idiom coach
+
+[code](https://github.com/gusanchefullstack/idioms-master-girl) · 2026
+
+- Daily speaking and writing coach; Gemma 4 and faster-whisper run locally, so 0 recordings leave the laptop.
+
 ### FX Checker — currency converter and rate research
 
 [live demo](https://fsdev-foreign-exchange-checker.vercel.app/) · [code](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker) · 2026
