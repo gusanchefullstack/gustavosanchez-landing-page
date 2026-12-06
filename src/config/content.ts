@@ -306,7 +306,7 @@ export const content: SiteContent = {
 
   caseStudies: {
     subtitle: "Selected proof",
-    title: "Four products. Four kinds of engineering judgment.",
+    title: "Five products. Five kinds of engineering judgment.",
     description:
       "Not a gallery of screenshots. These are short case studies about the tradeoffs, systems and verification behind production-minded software.",
     items: [
@@ -337,31 +337,54 @@ export const content: SiteContent = {
       },
       {
         number: "02",
-        name: "Nelson",
-        descriptor: "Full-stack personal budgeting",
+        name: "Voice Profile Onboarding",
+        descriptor: "Voice AI onboarding experiment",
         thesis:
-          "A financial model designed around how people actually reserve and spend money.",
-        image: "/projects/nelson-personal-budget-app.png",
-        imageAlt: "Nelson personal budget dashboard",
+          "A two-minute conversation instead of a long form, turned into a structured profile and providers worth adding.",
+        image: "/projects/voice-profile-onboarding.png",
+        imageAlt: "Voice Profile Onboarding voice guide speaking: a violet audio sphere and the guide's first question",
         challenge:
-          "Make forecast-versus-actual budgeting understandable while preserving the precision needed for balances, payment buckets and threshold alerts.",
+          "Build a useful household profile without a long form, and keep a real-time voice agent cheap enough to run for every new user.",
         approach:
-          "I modeled each expected payment as its own bucket, then connected the React product to an Express and Prisma backend with authentication, runtime validation and date-safe financial logic.",
+          "An ElevenLabs voice agent handles only the open-ended questions. Claude turns the transcript into a structured profile, then a fixed workflow (Claude plans, Google Places searches within 5 miles, Claude ranks) suggests the landlord, utilities, healthcare and nearby merchants. An A/B setup compares a single recording with the guided conversation.",
         outcome:
-          "Users can build a budget in guided or complete mode, see live balances and projections, and act on in-product insights across an accessible responsive interface.",
+          "Measuring the voice bill showed per-minute charges dominated, so the agent was narrowed to five topics with automatic hang-up and a smaller model. That cut voice cost per user by 70% while keeping profiles complete.",
         proof: [
-          { value: "3", label: "viewport sizes audited with axe" },
-          { value: "AA", label: "WCAG 2.2 accessibility target" },
-          { value: "2", label: "budget creation modes" },
+          { value: "−70%", label: "voice cost per user ($0.53 → $0.16)" },
+          { value: "2.0 min", label: "average call, down from 5.5" },
+          { value: "25", label: "location-aware suggestions per user" },
         ],
-        tags: ["React 19", "Express 5", "Prisma 7", "PostgreSQL", "Playwright"],
-        sdd: true,
+        tags: ["Next.js 16", "TypeScript", "Claude", "ElevenLabs", "Google Maps", "PostgreSQL"],
+        ai: true,
         inProgress: true,
-        liveUrl: "https://fsdev-nelson-frontend.vercel.app",
-        repoUrl: "https://github.com/gusanchefullstack/fsdev-nelson-frontend",
+        repoUrl: "https://github.com/gusanchefullstack/voice-profile-onboarding",
       },
       {
         number: "03",
+        name: "IdiomsMasterGirl",
+        descriptor: "Local-first AI idiom coach",
+        thesis:
+          "A patient English practice partner I built for my wife, with the tutor and speech recognition running on our laptop.",
+        image: "/projects/idioms-master-girl.png",
+        imageAlt: "IdiomsMasterGirl daily idiom practice interface",
+        challenge:
+          "Give an A2 learner daily speaking and writing practice with feedback that names the exact words she missed, without her voice recordings ever leaving the device.",
+        approach:
+          "I kept the open core local: Gemma 4 via Ollama is the tutor and faster-whisper handles speech recognition with per-word confidence, behind a Next.js app and a Python FastAPI service on SQLite. ElevenLabs voice is opt-in and cached.",
+        outcome:
+          "Each day she hears one curated idiom in a natural American voice, records it twice for accuracy and clarity scores with warm tips, writes three sentences the tutor grades and corrects, then reads them aloud, with a daily score, a 30-day chart and a streak.",
+        proof: [
+          { value: "0", label: "recordings that leave the laptop" },
+          { value: "2", label: "speech scores per attempt: accuracy and clarity" },
+          { value: "30-day", label: "progress chart, plus a daily streak" },
+        ],
+        tags: ["Next.js 16", "TypeScript", "Python", "FastAPI", "SQLite", "Ollama"],
+        sdd: true,
+        ai: true,
+        repoUrl: "https://github.com/gusanchefullstack/idioms-master-girl",
+      },
+      {
+        number: "04",
         name: "FX Checker",
         descriptor: "Tested currency intelligence",
         thesis:
@@ -385,28 +408,29 @@ export const content: SiteContent = {
         repoUrl: "https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker",
       },
       {
-        number: "04",
-        name: "Voice Profile Onboarding",
-        descriptor: "Voice AI onboarding experiment",
+        number: "05",
+        name: "Nelson",
+        descriptor: "Full-stack personal budgeting",
         thesis:
-          "A two-minute conversation instead of a long form, turned into a structured profile and providers worth adding.",
-        image: "/projects/voice-profile-onboarding.png",
-        imageAlt: "Voice Profile Onboarding voice guide speaking: a violet audio sphere and the guide's first question",
+          "A financial model designed around how people actually reserve and spend money.",
+        image: "/projects/nelson-personal-budget-app.png",
+        imageAlt: "Nelson personal budget dashboard",
         challenge:
-          "Build a useful household profile without a long form, and keep a real-time voice agent cheap enough to run for every new user.",
+          "Make forecast-versus-actual budgeting understandable while preserving the precision needed for balances, payment buckets and threshold alerts.",
         approach:
-          "An ElevenLabs voice agent handles only the open-ended questions. Claude turns the transcript into a structured profile, then a fixed workflow (Claude plans, Google Places searches within 5 miles, Claude ranks) suggests the landlord, utilities, healthcare and nearby merchants. An A/B setup compares a single recording with the guided conversation.",
+          "I modeled each expected payment as its own bucket, then connected the React product to an Express and Prisma backend with authentication, runtime validation and date-safe financial logic.",
         outcome:
-          "Measuring the voice bill showed per-minute charges dominated, so the agent was narrowed to five topics with automatic hang-up and a smaller model. That cut voice cost per user by 70% while keeping profiles complete.",
+          "Users can build a budget in guided or complete mode, see live balances and projections, and act on in-product insights across an accessible responsive interface.",
         proof: [
-          { value: "−70%", label: "voice cost per user ($0.53 → $0.16)" },
-          { value: "2.0 min", label: "average call, down from 5.5" },
-          { value: "25", label: "location-aware suggestions per user" },
+          { value: "3", label: "viewport sizes audited with axe" },
+          { value: "AA", label: "WCAG 2.2 accessibility target" },
+          { value: "2", label: "budget creation modes" },
         ],
-        tags: ["Next.js 16", "TypeScript", "Claude", "ElevenLabs", "Google Maps", "PostgreSQL"],
-        ai: true,
+        tags: ["React 19", "Express 5", "Prisma 7", "PostgreSQL", "Playwright"],
+        sdd: true,
         inProgress: true,
-        repoUrl: "https://github.com/gusanchefullstack/voice-profile-onboarding",
+        liveUrl: "https://fsdev-nelson-frontend.vercel.app",
+        repoUrl: "https://github.com/gusanchefullstack/fsdev-nelson-frontend",
       },
     ],
   },

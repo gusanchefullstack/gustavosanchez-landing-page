@@ -7,7 +7,7 @@ This is Gustavo's official portfolio. He is an electronic and telecommunications
 ## Portfolio
 
 - [Signal](https://www.gustavosanchez.dev/#intro): Role positioning, delivery evidence, location, and availability.
-- [Case studies](https://www.gustavosanchez.dev/#work): EnglishChunks.guru, Nelson, FX Checker, and Voice Profile Onboarding with constraints, system decisions, outcomes, and measured proof. The first three were built with spec-driven development (SDD); EnglishChunks.guru and Voice Profile Onboarding ship AI features.
+- [Case studies](https://www.gustavosanchez.dev/#work): EnglishChunks.guru, Voice Profile Onboarding, IdiomsMasterGirl, FX Checker, and Nelson with constraints, system decisions, outcomes, and measured proof. All but Voice Profile Onboarding were built with spec-driven development (SDD); EnglishChunks.guru, Voice Profile Onboarding, and IdiomsMasterGirl ship AI features.
 - [How Gustavo works](https://www.gustavosanchez.dev/#process): A four-stage workflow from problem framing through production verification.
 - [Experience](https://www.gustavosanchez.dev/#experience): Software engineering, enterprise GTM leadership, telecommunications engineering, education, and certifications.
 - [Social](https://www.gustavosanchez.dev/#social): Verified profiles on LinkedIn, X, Master.dev, Bluesky, GitHub, Frontend Mentor, and DEV.
