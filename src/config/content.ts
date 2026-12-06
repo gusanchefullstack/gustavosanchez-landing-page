@@ -356,7 +356,6 @@ export const content: SiteContent = {
         ],
         tags: ["Next.js 16", "TypeScript", "Claude", "ElevenLabs", "Google Maps", "PostgreSQL"],
         ai: true,
-        inProgress: true,
         repoUrl: "https://github.com/gusanchefullstack/voice-profile-onboarding",
       },
       {
