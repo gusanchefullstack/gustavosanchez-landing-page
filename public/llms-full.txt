@@ -124,6 +124,13 @@ An R&D experiment in voice-first onboarding. A new user types a few details, the
 
 Labels: AI features.
 
+### JobPilot — AI Job-Hunting Agent
+
+Repository: https://github.com/gusanchefullstack/jobpilot
+
+A full-stack AI job-hunting assistant. The user sets up a profile once (GPT-4o can fill it from an uploaded résumé PDF), then the agent finds IT jobs through the Adzuna API and GPT-4o scores each one 0–100 against the profile, with a match reason and matched and missing skills. For a chosen job, a single Browserbase session driven by Stagehand browses the company's homepage, About, Blog and Engineering pages, and GPT-4o builds a dossier: company overview, tech stack, culture, why the role exists and interview prep. A dashboard shows stats, recent activity and PostHog analytics charts. Built with Next.js 16, TypeScript, InsForge (auth, Postgres, storage), OpenAI GPT-4o, Browserbase, Stagehand and PostHog. Source only; not deployed yet.
+
+Labels: AI features.
 ## Additional project catalog
 
 - [GitHub User Search App](https://fsdev-github-user-search-app.vercel.app): React and TypeScript GitHub profile search with responsive themes and tested error states.
