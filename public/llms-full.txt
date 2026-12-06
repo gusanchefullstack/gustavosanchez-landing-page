@@ -66,6 +66,8 @@ Claude Code (subagents, Agent Skills), Cursor, GitHub Spec Kit, specification-dr
 
 - Claude Academy (Anthropic): Claude Code 101, Intro to MCP, Intro to Subagents, Intro to Agent Skills
 - masters.dev (formerly Frontend Masters): JavaScript Learning Path
+- Scrimba: The AI Engineer Path, Learn AI Agents, Python Programming (2026)
+- Master.dev: Own Your AI Stack with Local Models (2026)
 
 ## Languages
 

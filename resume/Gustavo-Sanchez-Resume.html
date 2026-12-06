@@ -1,7 +1,7 @@
 <!doctype html>
 <!--
-  Mirrors the wording of public/Gustavo-Sanchez-Resume.pdf (one Letter page).
-  The published PDF is supplied by the owner; this page is an editable fallback.
+  Source of public/Gustavo-Sanchez-Resume.pdf (Letter). Wording follows the owner's
+  "Gustavo Sanchez — CV (AI Software Engineer)" Claude Doc, with no phone or email (contact via the site form).
   To regenerate from it: run `npm run dev`, open /resume/Gustavo-Sanchez-Resume.html and
   print to PDF (Letter, margins Default so @page applies, headers/footers off) — or Playwright
   page.pdf({ format: "Letter", printBackground: true, preferCSSPageSize: true }).
@@ -147,6 +147,12 @@
         margin-top: 3pt;
       }
 
+      .stack {
+        margin-top: 1pt;
+        font-size: 9pt;
+        color: var(--muted);
+      }
+
       .certs li {
         margin-top: 1pt;
       }
@@ -155,11 +161,12 @@
   <body>
     <header>
       <h1>Gustavo Sanchez</h1>
-      <p class="role">Full-Stack Software Engineer · AI Products</p>
+      <p class="role">AI Software Engineer · Full-Stack (TypeScript, React, Next.js, Node.js, Python)</p>
       <p class="contact">
-        San Francisco, CA · U.S. work authorized, no sponsorship required ·
-        <a href="mailto:hello@gustavosanchez.dev">hello@gustavosanchez.dev</a> ·
-        <a href="https://www.gustavosanchez.dev/">gustavosanchez.dev</a> ·
+        San Francisco, CA · U.S. Permanent Resident (Green Card Holder), no sponsorship required
+      </p>
+      <p class="contact">
+        <a href="https://www.gustavosanchez.dev/#contact">gustavosanchez.dev</a> ·
         <a href="https://github.com/gusanchefullstack">github.com/gusanchefullstack</a> ·
         <a href="https://www.linkedin.com/in/gustavosanchezgalarza">linkedin.com/in/gustavosanchezgalarza</a>
       </p>
@@ -168,123 +175,187 @@
     <section>
       <h2>Summary</h2>
       <p>
-        Full-stack software engineer who builds and ships AI products with Next.js, React,
-        TypeScript, Node.js and Python: 20+ projects shipped in 2026, including EnglishChunks.guru,
-        a subscription AI speaking coach in production. I build with LLM APIs, agents, tool calling,
-        MCP and open-weight models. Before software: telecom network engineer, then 17 years leading
-        enterprise software sales at Microsoft and Genesys. I bring customer context, product
-        judgment and disciplined testing.
+        AI Software Engineer with full-stack experience building and shipping generative AI features in
+        production web applications. In 2026, built and deployed 20+ projects with TypeScript, React,
+        Next.js, Node.js, Python and PostgreSQL, including a paid AI speaking coach and a voice AI agent
+        that reduced cost per user by 70%. Hands-on with large language models (LLMs), LLM APIs, structured
+        output, AI agents with tool calling, multi-agent systems, Model Context Protocol (MCP), evals and
+        open-weight models. Practices spec-driven development, automated testing and web accessibility.
+        Background in telecommunications engineering and 17 years with enterprise customers at Microsoft and Genesys.
       </p>
     </section>
 
     <section class="skills">
       <h2>Skills</h2>
-      <p><b>Languages &amp; frontend:</b> TypeScript, JavaScript, Python; Next.js 16, React 19, accessibility (WCAG 2.2 AA)</p>
-      <p><b>Backend &amp; data:</b> Node.js, Express 5, REST APIs, PostgreSQL, MongoDB, Prisma, Drizzle, Zod, JWT auth, Stripe</p>
-      <p><b>Applied AI:</b> LLM APIs, structured output, agents with tool calling, evals, MCP; Gemma and gpt-oss (Ollama)</p>
-      <p><b>Tools &amp; quality:</b> Claude Code (subagents, Agent Skills), Cursor, GitHub Spec Kit; Vitest, Testing Library, Playwright; Vercel, Render, DigitalOcean</p>
-    </section>
-
-    <section>
-      <h2>Selected projects</h2>
-      <div class="item">
-        <div class="item-head">
-          <h3>EnglishChunks.guru — AI speaking coach in production</h3>
-          <span class="aside links"><a href="https://englishchunks.guru/">englishchunks.guru</a> · 2026</span>
-        </div>
-        <ul>
-          <li>Built and launched a Next.js 16 subscription product (TypeScript, Python, PostgreSQL, Stripe) with daily A1–C2 lessons, pronunciation scoring, LLM writing feedback and progress tracking.</li>
-          <li>Designed a privacy-first speech pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2, Gemma): 0 recordings sent to third-party AI APIs.</li>
-          <li>Automated AI content audits with open models, plus human review in an admin moderation queue.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="item-head">
-          <h3>IdiomsMasterGirl — local-first AI idiom coach</h3>
-          <span class="aside links"><a href="https://github.com/gusanchefullstack/idioms-master-girl">code</a> · 2026</span>
-        </div>
-        <ul>
-          <li>Daily speaking and writing coach; Gemma 4 and faster-whisper run locally, so 0 recordings leave the laptop.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="item-head">
-          <h3>FX Checker — currency converter and rate research</h3>
-          <span class="aside links">
-            <a href="https://fsdev-foreign-exchange-checker.vercel.app/">live demo</a> ·
-            <a href="https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker">code</a> · 2026
-          </span>
-        </div>
-        <ul>
-          <li>React 19 + TypeScript app with 5-year rate history, CSV export and offline fallback; 121 automated tests (Vitest, Testing Library) and a 100 Lighthouse accessibility score.</li>
-        </ul>
-      </div>
+      <p><b>AI and Machine Learning:</b> Generative AI, Large Language Models (LLMs), LLM APIs (Anthropic Claude, Google Gemini), AI Agents, Tool Calling, Multi-Agent Systems (Google ADK), Structured Output, LLM Evals, Model Context Protocol (MCP), Open-Weight Models (Gemma, gpt-oss), Local Models, Speech-to-Text and Voice AI (NVIDIA Parakeet, wav2vec2, Silero VAD, ElevenLabs)</p>
+      <p><b>Programming Languages:</b> TypeScript, JavaScript, Python, SQL, HTML, CSS</p>
+      <p><b>Frontend:</b> React, Next.js, Vite, Responsive Design, Web Accessibility (WCAG 2.2 AA)</p>
+      <p><b>Backend:</b> Node.js, Express.js, FastAPI, REST APIs, JWT Authentication, Zod, Stripe Payments</p>
+      <p><b>Databases and ORMs:</b> PostgreSQL, MongoDB, Prisma</p>
+      <p><b>Testing:</b> Unit Testing, End-to-End (E2E) Testing, Vitest, React Testing Library, Playwright, axe, Lighthouse</p>
+      <p><b>Cloud and DevOps:</b> AWS, Vercel, Render, Neon, DigitalOcean, Git, GitHub</p>
+      <p><b>AI-Assisted Development:</b> Claude Code, Cursor, GitHub Spec Kit (Spec-Driven Development), Figma MCP</p>
     </section>
 
     <section>
       <h2>Experience</h2>
       <div class="item">
         <div class="item-head">
-          <h3>Software Engineer, Independent Projects — Self-employed</h3>
-          <span class="aside">San Francisco, CA · May 2026 – Present</span>
+          <h3>Software Engineer — Independent Projects (Self-Employed)</h3>
+          <span class="aside">San Francisco, CA · Mar 2026 – Present</span>
         </div>
         <ul>
-          <li>Ship full-stack and AI products end to end; extend Claude Code with subagents, Agent Skills and MCP.</li>
-          <li>Work spec-first with GitHub Spec Kit, and review and test all AI-generated code before it ships.</li>
+          <li>Built and deployed 20+ full-stack web applications with React, Next.js, TypeScript, Node.js, Express, Python, PostgreSQL and Prisma on Vercel and Render.</li>
+          <li>Developed generative AI features: LLM API integrations with structured output, AI agents with tool calling, LLM evals, speech-to-text models and open-weight LLMs.</li>
+          <li>Wrote technical specs before code (GitHub Spec Kit) and used Claude Code and Cursor daily, reviewing and testing all AI-generated code before release.</li>
+          <li>Wrote unit and end-to-end tests with Vitest, React Testing Library and Playwright, and audited apps for WCAG 2.2 AA accessibility.</li>
         </ul>
       </div>
       <div class="item">
         <div class="item-head">
-          <h3>Sales Manager / Sales Director / Account Director — Genesys</h3>
-          <span class="aside">Colombia &amp; Latin America · 2017 – 2026</span>
+          <h3>Sales Manager, Commercial — Genesys</h3>
+          <span class="aside">Bogota, Colombia · Jul 2025 – Mar 2026</span>
         </div>
         <ul>
-          <li>FY26: led 5 account executives and 12+ partners to $4.2M in bookings, 40+ new customers and a $19M ACV pipeline.</li>
-          <li>Exceeded quota every full fiscal year FY23–FY25 and reached 157% in FY21.</li>
+          <li>Led 5 account executives and 12+ partners selling cloud contact center (CCaaS) software; delivered $4.2M in bookings, 40+ new customers and a $19M ACV pipeline in FY26.</li>
         </ul>
       </div>
       <div class="item">
         <div class="item-head">
-          <h3>Enterprise Account Executive / Solution Sales Professional — Microsoft</h3>
-          <span class="aside">Colombia · 2008 – 2016</span>
+          <h3>Sales Director, Commercial Latin America — Genesys</h3>
+          <span class="aside">Bogota, Colombia · Mar 2022 – Jun 2025</span>
         </div>
         <ul>
-          <li>Exceeded quota in 6 fiscal years (up to 185%); 3× Circle of Excellence Gold Club; grew cloud revenue 12% in FY15.</li>
+          <li>Exceeded 100% of bookings quota every full fiscal year (FY23–FY25), working with presales, marketing, partner and customer success teams.</li>
         </ul>
       </div>
       <div class="item">
         <div class="item-head">
-          <h3>Telecom &amp; Network Engineer — Telmex, Getronics, Damovo, Ericsson</h3>
-          <span class="aside">Colombia · 1999 – 2008</span>
+          <h3>Account Director — Genesys</h3>
+          <span class="aside">Bogota, Colombia · Jun 2017 – Mar 2022</span>
         </div>
         <ul>
-          <li>Designed a multitenant hosted IP-PBX platform that reached 3,000 deployed seats in its first year.</li>
+          <li>Managed enterprise accounts in banking, telecommunications, healthcare and education; reached 157% of quota in FY21.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Account Executive and Solution Sales Professional — Microsoft</h3>
+          <span class="aside">Bogota, Colombia · Oct 2008 – May 2016</span>
+        </div>
+        <ul>
+          <li>Sold Office 365, Azure and unified communications to enterprise and public-sector customers; reached up to 185% of quota and 3x Circle of Excellence Gold Club.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Product Engineer — Telmex</h3>
+          <span class="aside">Bogota, Colombia · Feb 2006 – Oct 2008</span>
+        </div>
+        <ul>
+          <li>Designed a multitenant hosted IP-PBX platform (Cisco CallManager, SIP trunking) that reached 3,000 deployed seats in one year.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Network Engineer — Getronics</h3>
+          <span class="aside">Bogota, Colombia · Jul 2003 – Feb 2006</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Presales Engineer — Damovo</h3>
+          <span class="aside">Bogota, Colombia · Jun 2001 – Jul 2003</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Operations and Maintenance Engineer — Ericsson</h3>
+          <span class="aside">Bogota, Colombia · Mar 1999 – Jun 2001</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-head">
+          <h3>EnglishChunks.guru — AI Speaking Coach (Production)</h3>
+          <span class="aside links"><a href="https://englishchunks.guru/">englishchunks.guru</a> · <a href="https://github.com/gusanchefullstack/englishchunks.guru">code</a></span>
+        </div>
+        <p class="stack">Next.js, TypeScript, Python, FastAPI, PostgreSQL, Stripe</p>
+        <ul>
+          <li>Built and launched a subscription web app that gives English learners (levels A1–C2) daily practice with AI speaking scores and writing feedback.</li>
+          <li>Designed a privacy-first speech-to-text pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2) that sends 0 voice recordings to third-party AI APIs.</li>
+          <li>Generated learner feedback with an open-weight LLM (Gemma), added ElevenLabs text-to-speech audio, and automated AI audits of the content library.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Voice Profile Onboarding — Voice AI Agent</h3>
+          <span class="aside links"><a href="https://github.com/gusanchefullstack/voice-profile-onboarding">code</a></span>
+        </div>
+        <p class="stack">Next.js, TypeScript, Claude API, ElevenLabs, Google Maps API, PostgreSQL</p>
+        <ul>
+          <li>Built a 2-minute voice AI conversation that creates a household profile and returns 25 location-based provider suggestions per user.</li>
+          <li>Reduced voice cost per user by 70% ($0.53 to $0.16) and average call time from 5.5 to 2.0 minutes.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>IdiomsMasterGirl — Local-First AI Idiom Coach</h3>
+          <span class="aside links"><a href="https://github.com/gusanchefullstack/idioms-master-girl">code</a></span>
+        </div>
+        <p class="stack">Next.js, TypeScript, Python, FastAPI, SQLite, Ollama</p>
+        <ul>
+          <li>Built a daily English practice app for an A2 learner: hear one idiom, record it twice for accuracy and clarity scores, then write three sentences the AI tutor grades and corrects.</li>
+          <li>Ran the open-weight LLM (Gemma 4 via Ollama) and speech-to-text (faster-whisper, per-word confidence) on the laptop, so 0 voice recordings leave the device.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>FX Checker — Currency Converter</h3>
+          <span class="aside links"><a href="https://fsdev-foreign-exchange-checker.vercel.app/">live demo</a> · <a href="https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker">code</a></span>
+        </div>
+        <p class="stack">React, TypeScript, Vitest, React Testing Library</p>
+        <ul>
+          <li>Shipped a currency converter with 5 years of rate history, multi-currency comparison, shareable URLs, CSV export and an offline fallback.</li>
+          <li>Wrote 121 automated tests and reached a Lighthouse accessibility score of 100.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Education &amp; certifications</h2>
+      <h2>Certifications</h2>
       <ul class="certs">
-        <li>Stanford Continuing Studies — Building Generative and Agentic AI Products (BUS190), Fall 2026</li>
-        <li>B.Eng., Electronic &amp; Telecommunications Engineering — Universidad del Cauca</li>
-        <li>MBA, Cum Laude — EADA Business School and CENTRUM PUCP</li>
+        <li><a href="https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url">AWS Certified AI Practitioner</a> — Amazon Web Services, 2026</li>
+        <li><a href="https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url">AWS Certified Cloud Practitioner</a> — Amazon Web Services, 2026</li>
+        <li><a href="https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url">Google Cloud Digital Leader</a> — Google Cloud, 2024</li>
+        <li>The AI Engineer Path — Scrimba, 2026</li>
+        <li>Learn AI Agents — Scrimba, 2026</li>
+        <li>Python Programming — Scrimba, 2026</li>
+        <li>Building Generative and Agentic AI Products — Stanford Continuing Studies, 2026</li>
         <li>
-          <a href="https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url">AWS Certified AI Practitioner</a> ·
-          <a href="https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url">AWS Cloud Practitioner</a> ·
-          <a href="https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url">Google Cloud Digital Leader</a> ·
-          <a href="https://www.credly.com/badges/a8285c18-9b20-4dcc-81e2-9762458b20ab/public_url">Azure Fundamentals</a>
+          <a href="https://academy.claude.com/verify/b9ae64aba19a0c5616a9f39fbe94b9d7">Claude Code 101</a>,
+          <a href="https://academy.claude.com/verify/0c9fc95bec0fb236987231b16ca4c37c">Introduction to Model Context Protocol</a>,
+          <a href="https://academy.claude.com/verify/14f96902a1ef00f639c807fc756ec30f">Introduction to Agent Skills</a>,
+          <a href="https://academy.claude.com/verify/747a1d67e015eafc0f60fd46c7ef291f">Introduction to Subagents</a> — Anthropic, 2026
         </li>
-        <li>
-          Claude Academy (Anthropic):
-          <a href="https://academy.claude.com/verify/b9ae64aba19a0c5616a9f39fbe94b9d7">Claude Code 101</a> ·
-          <a href="https://academy.claude.com/verify/0c9fc95bec0fb236987231b16ca4c37c">Intro to MCP</a> ·
-          <a href="https://academy.claude.com/verify/747a1d67e015eafc0f60fd46c7ef291f">Intro to Subagents</a> ·
-          <a href="https://academy.claude.com/verify/14f96902a1ef00f639c807fc756ec30f">Intro to Agent Skills</a>
-        </li>
-        <li>masters.dev (formerly Frontend Masters): JavaScript Learning Path</li>
-        <li><b>Languages:</b> English (professional working proficiency) · Spanish (native)</li>
+        <li>Own Your AI Stack with Local Models — Master.dev, 2026</li>
       </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="certs">
+        <li>Bachelor of Engineering, Electronic and Telecommunications Engineering — Universidad del Cauca, Colombia</li>
+        <li>Master of Business Administration (MBA) — EADA Business School, Spain, and CENTRUM PUCP, Peru, 2014</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p>English (professional), Spanish (native)</p>
     </section>
   </body>
 </html>

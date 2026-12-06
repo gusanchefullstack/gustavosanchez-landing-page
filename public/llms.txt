@@ -36,7 +36,7 @@ This is Gustavo's official portfolio. He is an electronic and telecommunications
 - [Full portfolio context](https://www.gustavosanchez.dev/llms-full.txt): Expanded background, capabilities, project catalog, writing, and contact details.
 - [XML sitemap](https://www.gustavosanchez.dev/sitemap.xml): Canonical site index.
 - [Résumé (Markdown)](https://www.gustavosanchez.dev/resume.md): Plain-text résumé — experience, skills, education, certifications, and languages. Easiest format for agents to parse.
-- [Résumé (PDF)](https://www.gustavosanchez.dev/Gustavo-Sanchez-Resume.pdf): One-page résumé for recruiting and professional review.
+- [Résumé (PDF)](https://www.gustavosanchez.dev/Gustavo-Sanchez-Resume.pdf): Résumé for recruiting and professional review.
 
 ## Contact
 
