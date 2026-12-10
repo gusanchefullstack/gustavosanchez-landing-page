@@ -306,7 +306,7 @@ export const content: SiteContent = {
 
   caseStudies: {
     subtitle: "Selected proof",
-    title: "Five products. Five kinds of engineering judgment.",
+    title: "Six products. Six kinds of engineering judgment.",
     description:
       "Not a gallery of screenshots. These are short case studies about the tradeoffs, systems and verification behind production-minded software.",
     items: [
@@ -408,6 +408,29 @@ export const content: SiteContent = {
       },
       {
         number: "05",
+        name: "JobPilot",
+        descriptor: "AI job-hunting agent",
+        thesis:
+          "An agent that does the preparation work of a job search, so the user only decides where to apply.",
+        image: "/projects/jobpilot.png",
+        imageAlt: "JobPilot dashboard with jobs found, average match rate, companies researched and a company research activity chart",
+        challenge:
+          "Cut the repetitive work before every application: reading dozens of postings, judging fit and researching each company from scratch.",
+        approach:
+          "The agent pulls IT jobs from the Adzuna API and has GPT-4o score each one 0–100 against the user's profile, with matched and missing skills. For a chosen job, a Browserbase session driven by Stagehand browses the company's public pages, and GPT-4o turns them into a structured dossier. Next.js 16 on InsForge handles auth, Postgres and storage.",
+        outcome:
+          "Users set up a profile once (GPT-4o can fill it from an uploaded résumé PDF), then search, review scored matches and research companies, with a dashboard of stats, recent activity and PostHog analytics.",
+        proof: [
+          { value: "0–100", label: "fit score per job, with matched and missing skills" },
+          { value: "5", label: "sections in each company research dossier" },
+          { value: "17", label: "build-plan features shipped" },
+        ],
+        tags: ["Next.js 16", "TypeScript", "OpenAI GPT-4o", "Browserbase", "Stagehand", "InsForge", "PostHog"],
+        ai: true,
+        repoUrl: "https://github.com/gusanchefullstack/jobpilot",
+      },
+      {
+        number: "06",
         name: "Nelson",
         descriptor: "Full-stack personal budgeting",
         thesis:
@@ -648,6 +671,15 @@ export const content: SiteContent = {
         sdd: true,
         image: "/projects/idioms-master-girl.png",
         repoUrl: "https://github.com/gusanchefullstack/idioms-master-girl",
+      },
+      {
+        title: "JobPilot — AI Job-Hunting Agent",
+        description:
+          "A full-stack AI job-hunting assistant. The user sets up a profile once (GPT-4o can fill it from an uploaded résumé PDF), then the agent finds IT jobs through the Adzuna API and GPT-4o scores each one 0–100 against the profile, with a match reason and matched and missing skills. For a chosen job, a single Browserbase session driven by Stagehand browses the company's homepage, About, Blog and Engineering pages, and GPT-4o builds a dossier: company overview, tech stack, culture, why the role exists and interview prep. A dashboard shows stats, recent activity and PostHog analytics charts, and the profile can be exported as a PDF résumé. Built on Next.js 16 with InsForge for auth, Postgres and storage. Not deployed yet.",
+        tags: ["AI", "Next.js 16", "React 19", "TypeScript", "OpenAI", "Browserbase", "Stagehand", "InsForge", "PostgreSQL", "PostHog", "TailwindCSS", "Zod"],
+        kind: "fullstack",
+        image: "/projects/jobpilot.png",
+        repoUrl: "https://github.com/gusanchefullstack/jobpilot",
       },
       {
         title: "Nelson — Personal Budget App",
