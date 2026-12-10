@@ -122,6 +122,15 @@ Bogota, Colombia · Mar 1999 – Jun 2001
 - Shipped a currency converter with 5 years of rate history, multi-currency comparison, shareable URLs, CSV export and an offline fallback.
 - Wrote 121 automated tests and reached a Lighthouse accessibility score of 100.
 
+### JobPilot — AI Job-Hunting Agent
+
+[code](https://github.com/gusanchefullstack/jobpilot)
+
+*Next.js, TypeScript, OpenAI GPT-4o, Browserbase, Stagehand, InsForge, PostHog*
+
+- Built an agent that finds IT jobs through the Adzuna API and scores each one 0–100 against the user's profile with GPT-4o, listing matched and missing skills.
+- Researched companies with a Browserbase + Stagehand browsing agent that reads their public pages and builds a 5-part dossier: overview, tech stack, culture, why the role exists and interview prep.
+
 ## Certifications
 
 - [AWS Certified AI Practitioner](https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url) — Amazon Web Services, 2026
@@ -136,11 +145,8 @@ Bogota, Colombia · Mar 1999 – Jun 2001
 - Own Your AI Stack with Local Models — Master.dev, 2026
 - JavaScript Learning Path — masters.dev (formerly Frontend Masters)
 
-## Education
+## Education and languages
 
 - Bachelor of Engineering, Electronic and Telecommunications Engineering — Universidad del Cauca, Colombia
 - Master of Business Administration (MBA) — EADA Business School, Spain, and CENTRUM PUCP, Peru, 2014
-
-## Languages
-
-English (professional), Spanish (native)
+- **Languages:** English (professional), Spanish (native)
