@@ -105,6 +105,6 @@ Bogota, Colombia | 2008 – 2016
 
 **B.E., Electronic and Telecommunications Engineering** — Universidad del Cauca, Colombia
 
-**Certifications:** [AWS Certified AI Practitioner](https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url) (2026) | [AWS Certified Cloud Practitioner](https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url) (2026) | Building Generative and Agentic AI Products — Stanford Continuing Studies (2026) | [Google Cloud Digital Leader](https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url) (2024) | [Microsoft Azure Fundamentals](https://www.credly.com/badges/a8285c18-9b20-4dcc-81e2-9762458b20ab/public_url)
+**Certifications:** [AWS Certified AI Practitioner](https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url) (2026) | [AWS Certified Cloud Practitioner](https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url) (2026) | [Building Generative and Agentic AI Products — Stanford Continuing Studies](https://www.verix.io/credential/0841fdf8-94e8-4120-aefe-429089e9106e) (2026) | [Google Cloud Digital Leader](https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url) (2024) | [Microsoft Azure Fundamentals](https://www.credly.com/badges/a8285c18-9b20-4dcc-81e2-9762458b20ab/public_url)
 
 **Languages:** English (Professional), Spanish (Native)
