@@ -51,7 +51,7 @@ Claude Code (subagents, Agent Skills), Cursor, GitHub Spec Kit, specification-dr
 
 ## Education
 
-- Stanford Continuing Studies — Building Generative and Agentic AI Products (BUS190), Fall 2026
+- Stanford Continuing Studies — Building Generative and Agentic AI Products (BUS190), Fall 2026 — credential: https://www.verix.io/credential/0841fdf8-94e8-4120-aefe-429089e9106e
 - MBA, Cum Laude — EADA Business School and CENTRUM PUCP
 - B.Eng., Electronic & Telecommunications Engineering — Universidad del Cauca
 
