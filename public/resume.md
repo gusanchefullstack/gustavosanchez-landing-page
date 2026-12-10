@@ -1,8 +1,8 @@
 # Gustavo Sanchez
 
-AI Software Engineer · Full-Stack (TypeScript, React, Next.js, Node.js, Python)
+AI Software Engineer | Full-Stack (TypeScript, React, Next.js, Node.js, Python)
 
-San Francisco, CA · U.S. Permanent Resident (Green Card Holder), no sponsorship required
+San Francisco, CA · U.S. Permanent Resident (No Sponsorship Required)
 
 [gustavosanchez.dev](https://www.gustavosanchez.dev/#contact) · [github.com/gusanchefullstack](https://github.com/gusanchefullstack) · [linkedin.com/in/gustavosanchezgalarza](https://www.linkedin.com/in/gustavosanchezgalarza)
 
@@ -10,99 +10,57 @@ San Francisco, CA · U.S. Permanent Resident (Green Card Holder), no sponsorship
 
 ## Summary
 
-AI Software Engineer with full-stack experience building and shipping generative AI features in production web applications. In 2026, built and deployed 20+ projects with TypeScript, React, Next.js, Node.js, Python and PostgreSQL, including a paid AI speaking coach and a voice AI agent that reduced cost per user by 70%. Hands-on with large language models (LLMs), LLM APIs, structured output, AI agents with tool calling, multi-agent systems, Model Context Protocol (MCP), evals and open-weight models. Practices spec-driven development, automated testing and web accessibility. Background in telecommunications engineering and 17 years with enterprise customers at Microsoft and Genesys.
+AI and Full-Stack Software Engineer building and shipping production generative AI web applications with TypeScript, React, Next.js, Node.js, Python, and PostgreSQL. Shipped 20+ applications in 2026 featuring LLM APIs, structured outputs, tool-calling agents, voice AI pipelines, and open-weight models—including a production AI speaking coach with 86% active user engagement and a voice agent that cut per-user inference costs by 70%. Combines hands-on, test-driven engineering with 17 years of enterprise cloud and SaaS experience at Microsoft and Genesys.
 
-## Skills
+## Technical Skills
 
-**AI and Machine Learning:** Generative AI, Large Language Models (LLMs), LLM APIs (Anthropic Claude, Google Gemini), AI Agents, Tool Calling, Multi-Agent Systems (Google ADK), Structured Output, LLM Evals, Model Context Protocol (MCP), Open-Weight Models (Gemma, gpt-oss), Local Models, Speech-to-Text and Voice AI (NVIDIA Parakeet, wav2vec2, Silero VAD, ElevenLabs)
+**AI & LLMs:** Generative AI, LLM APIs (Anthropic Claude, Google Gemini, OpenAI), AI Agents & Tool Calling, Multi-Agent Systems (Google ADK), Structured Output, LLM Evals, Model Context Protocol (MCP), Open-Weight & Local Models (Gemma, Ollama), Voice AI & STT (NVIDIA Parakeet, wav2vec2, faster-whisper, Silero VAD, ElevenLabs)
 
-**Programming Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS
+**Languages & Frameworks:** TypeScript, JavaScript, Python, SQL, React, Next.js, Vite, Node.js, Express.js, FastAPI, REST APIs
 
-**Frontend:** React, Next.js, Vite, Responsive Design, Web Accessibility (WCAG 2.2 AA)
+**Data, Auth & Payments:** PostgreSQL, MongoDB, SQLite, Prisma, Zod, JWT Authentication, Stripe
 
-**Backend:** Node.js, Express.js, FastAPI, REST APIs, JWT Authentication, Zod, Stripe Payments
+**Quality, Cloud & Tooling:** Vitest, React Testing Library, Playwright, WCAG 2.2 AA (axe, Lighthouse), AWS, Vercel, Render, Neon, DigitalOcean, Git/GitHub, Claude Code, Cursor, Spec-Driven Development
 
-**Databases and ORMs:** PostgreSQL, MongoDB, Prisma
+## Engineering Experience
 
-**Testing:** Unit Testing, End-to-End (E2E) Testing, Vitest, React Testing Library, Playwright, axe, Lighthouse
+### Software Engineer (Independent)
 
-**Cloud and DevOps:** AWS, Vercel, Render, Neon, DigitalOcean, Git, GitHub
+San Francisco, CA | Mar 2026 – Present
 
-**AI-Assisted Development:** Claude Code, Cursor, GitHub Spec Kit (Spec-Driven Development), Figma MCP
+- Architected and deployed 20+ full-stack and AI-native web applications using TypeScript, React, Next.js, Node.js, Python, and PostgreSQL across Vercel, Render, and Neon.
+- Engineered production generative AI workflows—including structured LLM outputs, tool-calling agents, browser automation, and privacy-first speech-to-text pipelines—prioritizing latency, cost efficiency, and evaluation reliability.
+- Enforced software quality through spec-driven development (GitHub Spec Kit), automated unit and E2E test suites (Vitest, React Testing Library, Playwright), and WCAG 2.2 AA accessibility audits.
 
-## Experience
+## Featured AI & Full-Stack Projects
 
-### Software Engineer — Independent Projects (Self-Employed)
-
-San Francisco, CA · Mar 2026 – Present
-
-- Built and deployed 20+ full-stack web applications with React, Next.js, TypeScript, Node.js, Express, Python, PostgreSQL and Prisma on Vercel and Render.
-- Developed generative AI features: LLM API integrations with structured output, AI agents with tool calling, LLM evals, speech-to-text models and open-weight LLMs.
-- Wrote technical specs before code (GitHub Spec Kit) and used Claude Code and Cursor daily, reviewing and testing all AI-generated code before release.
-- Wrote unit and end-to-end tests with Vitest, React Testing Library and Playwright, and audited apps for WCAG 2.2 AA accessibility.
-
-### Sales Manager, Commercial — Genesys
-
-Bogota, Colombia · Jul 2025 – Mar 2026
-
-- Led 5 account executives and 12+ partners selling cloud contact center (CCaaS) software; delivered $4.2M in bookings, 40+ new customers and a $19M ACV pipeline in FY26.
-
-### Sales Director, Commercial Latin America — Genesys
-
-Bogota, Colombia · Mar 2022 – Jun 2025
-
-- Exceeded 100% of bookings quota every full fiscal year (FY23–FY25), working with presales, marketing, partner and customer success teams.
-
-### Account Director — Genesys
-
-Bogota, Colombia · Jun 2017 – Mar 2022
-
-- Managed enterprise accounts in banking, telecommunications, healthcare and education; reached 157% of quota in FY21.
-
-### Account Executive and Solution Sales Professional — Microsoft
-
-Bogota, Colombia · Oct 2008 – May 2016
-
-- Sold Office 365, Azure and unified communications to enterprise and public-sector customers; reached up to 185% of quota and 3x Circle of Excellence Gold Club.
-
-### Product Engineer — Telmex
-
-Bogota, Colombia · Feb 2006 – Oct 2008
-
-- Designed a multitenant hosted IP-PBX platform (Cisco CallManager, SIP trunking) that reached 3,000 deployed seats in one year.
-
-### Network Engineer — Getronics
-
-Bogota, Colombia · Jul 2003 – Feb 2006
-
-### Presales Engineer — Damovo
-
-Bogota, Colombia · Jun 2001 – Jul 2003
-
-### Operations and Maintenance Engineer — Ericsson
-
-Bogota, Colombia · Mar 1999 – Jun 2001
-
-## Projects
-
-### EnglishChunks.guru — AI Speaking Coach (Production)
+### EnglishChunks.guru — Production AI Speaking Coach
 
 [englishchunks.guru](https://englishchunks.guru/) · [code](https://github.com/gusanchefullstack/englishchunks.guru)
 
 *Next.js, TypeScript, Python, FastAPI, PostgreSQL, Stripe*
 
-- Built and launched a subscription web app that gives English learners (levels A1–C2) daily practice with AI speaking scores and writing feedback.
-- Designed a privacy-first speech-to-text pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2) that sends 0 voice recordings to third-party AI APIs.
-- Generated learner feedback with an open-weight LLM (Gemma), added ElevenLabs text-to-speech audio, and automated AI audits of the content library.
+- Launched a subscription-based AI language coach serving A1–C2 learners, achieving 86% active engagement (19 active learners out of 22 registered users) through daily speaking and writing feedback loops.
+- Engineered a privacy-first speech-to-text pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2) that processes audio without transmitting voice recordings to third-party AI APIs.
+- Integrated open-weight LLM inference (Gemma) for learner evaluations, ElevenLabs for text-to-speech audio, and automated AI content-library audits to maintain pedagogical quality.
 
-### Voice Profile Onboarding — Voice AI Agent
+### Voice Profile Onboarding — Real-Time Voice AI Agent
 
 [code](https://github.com/gusanchefullstack/voice-profile-onboarding)
 
 *Next.js, TypeScript, Claude API, ElevenLabs, Google Maps API, PostgreSQL*
 
-- Built a 2-minute voice AI conversation that creates a household profile and returns 25 location-based provider suggestions per user.
-- Reduced voice cost per user by 70% ($0.53 to $0.16) and average call time from 5.5 to 2.0 minutes.
+- Prototyped a conversational voice agent that captures household profiles in a 2-minute call and returns 25 location-matched provider recommendations via Google Maps API.
+- Slashed unit voice costs by 70% ($0.53 to $0.16 per user) and cut average call duration by 64% (5.5 to 2.0 minutes) by optimizing prompt orchestration and turn-taking flow.
+
+### JobPilot — Autonomous Job-Hunting & Research Agent
+
+[code](https://github.com/gusanchefullstack/jobpilot)
+
+*Next.js, TypeScript, OpenAI GPT-4o, Browserbase, Stagehand, PostHog*
+
+- Created an autonomous agent that ingests IT job listings via the Adzuna API and scores role fit (0–100) against candidate profiles using GPT-4o, surfacing matched and missing skills.
+- Automated company intelligence using a Browserbase + Stagehand web-browsing agent that extracts public company data into a 5-part dossier (overview, tech stack, culture, role rationale, and interview prep).
 
 ### IdiomsMasterGirl — Local-First AI Idiom Coach
 
@@ -110,43 +68,43 @@ Bogota, Colombia · Mar 1999 – Jun 2001
 
 *Next.js, TypeScript, Python, FastAPI, SQLite, Ollama*
 
-- Built a daily English practice app for an A2 learner: hear one idiom, record it twice for accuracy and clarity scores, then write three sentences the AI tutor grades and corrects.
-- Ran the open-weight LLM (Gemma 4 via Ollama) and speech-to-text (faster-whisper, per-word confidence) on the laptop, so 0 voice recordings leave the device.
+- Designed an offline-capable daily English practice app delivering word-level pronunciation scoring and AI-graded sentence feedback for A2 learners.
+- Deployed local inference using Gemma 4 (Ollama) and faster-whisper with per-word confidence scoring, guaranteeing zero data egress for user voice recordings.
 
-### FX Checker — Currency Converter
+### FX Checker — Foreign Exchange Analytics App
 
 [live demo](https://fsdev-foreign-exchange-checker.vercel.app/) · [code](https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker)
 
 *React, TypeScript, Vitest, React Testing Library*
 
-- Shipped a currency converter with 5 years of rate history, multi-currency comparison, shareable URLs, CSV export and an offline fallback.
-- Wrote 121 automated tests and reached a Lighthouse accessibility score of 100.
+- Delivered a multi-currency converter featuring 5-year historical rates, shareable URL state, CSV export, and offline fallback.
+- Validated reliability and usability with 121 automated tests and a 100/100 Lighthouse accessibility score.
 
-### JobPilot — AI Job-Hunting Agent
+## Prior Enterprise Experience
 
-[code](https://github.com/gusanchefullstack/jobpilot)
+### Genesys
 
-*Next.js, TypeScript, OpenAI GPT-4o, Browserbase, Stagehand, InsForge, PostHog*
+Bogota, Colombia | 2017 – 2026
 
-- Built an agent that finds IT jobs through the Adzuna API and scores each one 0–100 against the user's profile with GPT-4o, listing matched and missing skills.
-- Researched companies with a Browserbase + Stagehand browsing agent that reads their public pages and builds a 5-part dossier: overview, tech stack, culture, why the role exists and interview prep.
+*Sales Manager, Commercial (2025–2026) | Sales Director, LATAM (2022–2025) | Account Director (2017–2022)*
 
-## Certifications
+- Directed commercial cloud contact center (CCaaS) go-to-market teams across 5 account executives and 12+ partners, delivering $4.2M in bookings, 40+ new customers, and a $19M ACV pipeline in FY26.
+- Exceeded 100% of annual bookings quota every full fiscal year (FY23–FY25) and reached 157% of quota in FY21, partnering closely with presales engineering and customer success teams across banking, telecom, and healthcare.
 
-- [AWS Certified AI Practitioner](https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url) — Amazon Web Services, 2026
-- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url) — Amazon Web Services, 2026
-- [Google Cloud Digital Leader](https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url) — Google Cloud, 2024
-- [Microsoft Azure Fundamentals](https://www.credly.com/badges/a8285c18-9b20-4dcc-81e2-9762458b20ab/public_url) — Microsoft
-- The AI Engineer Path — Scrimba, 2026
-- Learn AI Agents — Scrimba, 2026
-- Python Programming — Scrimba, 2026
-- Building Generative and Agentic AI Products — Stanford Continuing Studies, 2026
-- [Claude Code 101](https://academy.claude.com/verify/b9ae64aba19a0c5616a9f39fbe94b9d7), [Introduction to Model Context Protocol](https://academy.claude.com/verify/0c9fc95bec0fb236987231b16ca4c37c), [Introduction to Agent Skills](https://academy.claude.com/verify/14f96902a1ef00f639c807fc756ec30f), [Introduction to Subagents](https://academy.claude.com/verify/747a1d67e015eafc0f60fd46c7ef291f) — Anthropic, 2026
-- Own Your AI Stack with Local Models — Master.dev, 2026
-- JavaScript Learning Path — masters.dev (formerly Frontend Masters)
+### Microsoft
 
-## Education and languages
+Bogota, Colombia | 2008 – 2016
 
-- Bachelor of Engineering, Electronic and Telecommunications Engineering — Universidad del Cauca, Colombia
-- Master of Business Administration (MBA) — EADA Business School, Spain, and CENTRUM PUCP, Peru, 2014
-- **Languages:** English (professional), Spanish (native)
+*Account Executive & Solution Sales Professional*
+
+- Drove enterprise and public-sector adoption of Azure, Office 365, and unified communications, achieving up to 185% of quota and earning 3x Circle of Excellence Gold Club recognition.
+
+## Education & Certifications
+
+**Master of Business Administration (MBA)** — EADA Business School (Spain) & CENTRUM PUCP (Peru)
+
+**B.E., Electronic and Telecommunications Engineering** — Universidad del Cauca, Colombia
+
+**Certifications:** [AWS Certified AI Practitioner](https://www.credly.com/badges/d2ab32e8-eb2e-4993-a51c-03eb8194b60d/public_url) (2026) | [AWS Certified Cloud Practitioner](https://www.credly.com/badges/a1bd5121-934e-4c51-86f2-e1b2ae272d0c/public_url) (2026) | Building Generative and Agentic AI Products — Stanford Continuing Studies (2026) | [Google Cloud Digital Leader](https://www.credly.com/badges/8c368784-8810-48ff-bcd4-a62745958942/public_url) (2024) | [Microsoft Azure Fundamentals](https://www.credly.com/badges/a8285c18-9b20-4dcc-81e2-9762458b20ab/public_url)
+
+**Languages:** English (Professional), Spanish (Native)
