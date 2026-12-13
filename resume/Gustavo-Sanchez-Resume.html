@@ -236,6 +236,18 @@
       </div>
       <div class="item">
         <div class="item-head">
+          <h3>Campaign Budget Agent — AI Ad-Budget Allocation Agent</h3>
+          <span class="aside links"><a href="https://gusanchefullstack.github.io/campaign-budget-agent/">decision explorer</a> · <a href="https://github.com/gusanchefullstack/campaign-budget-agent">code</a></span>
+        </div>
+        <p class="stack">Python, Claude API (Message Batches), SQLite, LLM evaluation</p>
+        <ul>
+          <li>Built an AI agent for HackerRank Orchestrate (December 2026) that allocated ad budgets for 500 client requests across 30 brands, using only delivery, outcome, and A/B-test evidence available by each request's cutoff date.</li>
+          <li>Separated judgment from money: Claude parses requests and writes rationales, while a deterministic Python planner enforces eligibility, metric limits, and spend caps; an independent SQL evaluator re-derived every number (500/500 passed, 37/37 reference plans matched).</li>
+          <li>Ran all 500 decisions through the Message Batches API for about $13 in model calls ($0.026 per request), publishing each decision's evidence and step-by-step agent trace in a Decision Explorer.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head">
           <h3>Voice Profile Onboarding — Real-Time Voice AI Agent</h3>
           <span class="aside links"><a href="https://github.com/gusanchefullstack/voice-profile-onboarding">code</a></span>
         </div>

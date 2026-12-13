@@ -44,6 +44,16 @@ San Francisco, CA | Mar 2026 – Present
 - Engineered a privacy-first speech-to-text pipeline (Silero VAD, NVIDIA Parakeet, wav2vec2) that processes audio without transmitting voice recordings to third-party AI APIs.
 - Integrated open-weight LLM inference (Gemma) for learner evaluations, ElevenLabs for text-to-speech audio, and automated AI content-library audits to maintain pedagogical quality.
 
+### Campaign Budget Agent — AI Ad-Budget Allocation Agent
+
+[decision explorer](https://gusanchefullstack.github.io/campaign-budget-agent/) · [code](https://github.com/gusanchefullstack/campaign-budget-agent)
+
+*Python, Claude API (Message Batches), SQLite, LLM evaluation*
+
+- Built an AI agent for HackerRank Orchestrate (December 2026) that allocated ad budgets for 500 client requests across 30 brands, using only delivery, outcome, and A/B-test evidence available by each request's cutoff date.
+- Separated judgment from money: Claude parses requests and writes rationales, while a deterministic Python planner enforces eligibility, metric limits, and spend caps; an independent SQL evaluator re-derived every number (500/500 passed, 37/37 reference plans matched).
+- Ran all 500 decisions through the Message Batches API for about $13 in model calls ($0.026 per request), publishing each decision's evidence and step-by-step agent trace in a Decision Explorer.
+
 ### Voice Profile Onboarding — Real-Time Voice AI Agent
 
 [code](https://github.com/gusanchefullstack/voice-profile-onboarding)
