@@ -7,7 +7,7 @@ This is Gustavo's official portfolio. He is an electronic and telecommunications
 ## Portfolio
 
 - [Signal](https://www.gustavosanchez.dev/#intro): Role positioning, delivery evidence, location, and availability.
-- [Case studies](https://www.gustavosanchez.dev/#work): EnglishChunks.guru, Voice Profile Onboarding, IdiomsMasterGirl, FX Checker, JobPilot, and Nelson with constraints, system decisions, outcomes, and measured proof. EnglishChunks.guru, IdiomsMasterGirl, FX Checker, and Nelson were built with spec-driven development (SDD); EnglishChunks.guru, Voice Profile Onboarding, IdiomsMasterGirl, and JobPilot ship AI features.
+- [Case studies](https://www.gustavosanchez.dev/#work): EnglishChunks.guru, Voice Profile Onboarding, IdiomsMasterGirl, FX Checker, JobPilot, Campaign Budget Agent, and Nelson with constraints, system decisions, outcomes, and measured proof. EnglishChunks.guru, IdiomsMasterGirl, FX Checker, and Nelson were built with spec-driven development (SDD); EnglishChunks.guru, Voice Profile Onboarding, IdiomsMasterGirl, JobPilot, and Campaign Budget Agent ship AI features.
 - [How Gustavo works](https://www.gustavosanchez.dev/#process): A four-stage workflow from problem framing through production verification.
 - [Experience](https://www.gustavosanchez.dev/#experience): Software engineering, enterprise GTM leadership, telecommunications engineering, education, and certifications.
 - [Social](https://www.gustavosanchez.dev/#social): Verified profiles on LinkedIn, X, Master.dev, Bluesky, GitHub, Frontend Mentor, and DEV.
@@ -21,6 +21,7 @@ This is Gustavo's official portfolio. He is an electronic and telecommunications
 - [FX Checker](https://fsdev-foreign-exchange-checker.vercel.app): A tested currency intelligence interface with live rates, history, comparison, export, and offline fallback (121 automated tests, 100 Lighthouse accessibility). Spec-driven.
 - [Voice Profile Onboarding](https://github.com/gusanchefullstack/voice-profile-onboarding): A voice-first onboarding experiment where a two-minute ElevenLabs conversation and Claude build a structured profile and suggest location-aware providers; voice cost per user cut 70%. AI features; source only.
 - [JobPilot](https://github.com/gusanchefullstack/jobpilot): An AI job-hunting agent that finds jobs through Adzuna, scores each 0–100 against the user's profile with GPT-4o, and researches companies with a Browserbase + Stagehand browsing agent. AI features; source only.
+- [Campaign Budget Agent](https://gusanchefullstack.github.io/campaign-budget-agent/): An AI agent that allocates ad budgets from evidence available by a cutoff date; a deterministic planner makes the money decisions and an independent evaluator re-derives every number (500/500 pass, 37/37 reference plans matched). Built for HackerRank Orchestrate. AI features; Decision Explorer live, source on GitHub.
 
 ## Profiles
 
