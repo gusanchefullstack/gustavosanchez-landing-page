@@ -1,25 +1,29 @@
 import { process, type ProcessStage } from '@/lib/content'
 import { BrandMark, Icon } from './icons'
+import { ProcessTrack } from './process-track'
 import { overline } from './ui'
 
 const MCP = 'Model Context Protocol (MCP)'
 
 function ProcessNode({ stage, branch = false }: { stage: ProcessStage; branch?: boolean }) {
   return (
-    <div className={`flex h-full min-w-0 gap-2.5 border bg-panel p-3 sm:gap-4 sm:p-4 lg:landscape:flex-col lg:landscape:items-start lg:landscape:gap-2.5 lg:landscape:p-3 ${branch ? 'flex-col' : 'flex-wrap items-center justify-between'} ${stage.highlight ? 'border-accent' : 'border-line'}`}>
-      <div className="min-w-0 flex-1">
-        <p className="mb-1 font-mono text-sm leading-snug text-accent [overflow-wrap:anywhere]">{stage.id}</p>
-        <h4 className="text-base leading-snug font-bold [overflow-wrap:anywhere]">{stage.label}</h4>
-        <p className="mt-1 text-sm leading-relaxed text-sub">{stage.description}</p>
-      </div>
-      <div className="flex flex-wrap gap-1.5 text-accent">
-        {stage.brands.map(brand => (
-          <span key={brand} title={brand === 'modelcontextprotocol' ? MCP : undefined} className="grid size-8 place-items-center border border-line bg-page">
-            <BrandMark brand={brand} size={18} />
-            {brand === 'modelcontextprotocol' && <span className="sr-only">{MCP}</span>}
-          </span>
-        ))}
-        {stage.icon && <span className="grid size-8 place-items-center border border-line bg-page"><Icon name={stage.icon} size={18} /></span>}
+    // min-height comes from ProcessTrack, which gives every card the height of the tallest one.
+    <div className={`flex min-h-[var(--process-node-height,0px)] min-w-0 flex-col border border-line bg-panel shadow-illustration ${branch ? 'justify-start' : 'justify-center lg:landscape:justify-start'}`}>
+      <div data-process-content className={`flex min-w-0 gap-1.5 px-2.5 py-2 sm:gap-2 sm:px-3 lg:landscape:flex-col lg:landscape:items-start ${branch ? 'flex-col' : 'flex-wrap items-center justify-between'}`}>
+        <div className="min-w-0 flex-1">
+          <p className="mb-1 font-mono text-sm leading-snug text-accent [overflow-wrap:anywhere]">{stage.id}</p>
+          <h4 className="text-base leading-snug font-bold [overflow-wrap:anywhere]">{stage.label}</h4>
+          <p className="mt-0.5 text-sm leading-5 text-sub">{stage.description}</p>
+        </div>
+        <div className="flex flex-wrap gap-1.5 text-accent">
+          {stage.brands.map(brand => (
+            <span key={brand} title={brand === 'modelcontextprotocol' ? MCP : undefined} className="grid size-7 place-items-center border border-line bg-page">
+              <BrandMark brand={brand} size={18} />
+              {brand === 'modelcontextprotocol' && <span className="sr-only">{MCP}</span>}
+            </span>
+          ))}
+          {stage.icon && <span className="grid size-7 place-items-center border border-line bg-page"><Icon name={stage.icon} size={18} /></span>}
+        </div>
       </div>
     </div>
   )
@@ -61,7 +65,7 @@ export function ProcessFlow() {
       <h3 id="process-title" className={`${overline} mb-3 text-accent`}>{process.label}</h3>
       <div className="rounded-xl border border-line bg-tint bg-[radial-gradient(circle,var(--line)_1px,transparent_1px)] bg-size-[16px_16px] p-3 sm:p-6">
         <p className={`${overline} mb-5 border-b border-line pb-3 text-accent`}>{process.title}</p>
-        <ol role="list" className="lg:landscape:grid lg:landscape:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.15fr)] lg:landscape:items-center lg:landscape:gap-7">
+        <ProcessTrack className="lg:landscape:grid lg:landscape:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.15fr)] lg:landscape:items-center lg:landscape:gap-7">
           <li>
             <div className="mx-auto max-w-sm"><ProcessNode stage={process.spec} /></div>
             <ProcessTrace kind="split" />
@@ -80,7 +84,7 @@ export function ProcessFlow() {
               {index < process.delivery.length - 1 && <><ProcessTrace kind="straight" /><LandscapeTrace kind="straight" /></>}
             </li>
           ))}
-        </ol>
+        </ProcessTrack>
       </div>
     </section>
   )
