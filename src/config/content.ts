@@ -306,7 +306,7 @@ export const content: SiteContent = {
 
   caseStudies: {
     subtitle: "Selected proof",
-    title: "Six products. Six kinds of engineering judgment.",
+    title: "Seven products. Seven kinds of engineering judgment.",
     description:
       "Not a gallery of screenshots. These are short case studies about the tradeoffs, systems and verification behind production-minded software.",
     items: [
@@ -431,6 +431,30 @@ export const content: SiteContent = {
       },
       {
         number: "06",
+        name: "Campaign Budget Agent",
+        descriptor: "AI ad-budget allocation agent",
+        thesis:
+          "An agent that decides where a client's next ad dollars go, and shows the evidence behind every dollar.",
+        image: "/projects/campaign-budget-agent.png",
+        imageAlt: "Decision Explorer showing a Target request and its seven-step agent trace, with the planner table funding ad_09 for $125",
+        challenge:
+          "Allocate the next ad budget for 500 client requests across 30 brands, using only delivery, outcome and A/B-test evidence available by each request's cutoff date, while respecting a secondary metric limit, eligible audiences and spend caps.",
+        approach:
+          "Python tools read the evidence from SQLite. Claude parses each request and writes the explanation, but a deterministic planner makes every money decision: eligibility, limits, caps and ranking. An independent evaluator re-derives every number from SQL, and each case leaves a step-by-step trace, published in a Decision Explorer.",
+        outcome:
+          "Built for HackerRank Orchestrate (December 2026): all 500 requests decided through the Message Batches API for about $13 in model calls. A rationale check added after submission caught two placeholder explanations; they were regenerated with identical decisions.",
+        proof: [
+          { value: "37/37", label: "worked reference plans matched exactly" },
+          { value: "500/500", label: "decisions passed the independent evaluator" },
+          { value: "$0.026", label: "model cost per request" },
+        ],
+        tags: ["Python", "Claude Opus 5.5", "Message Batches API", "SQLite", "LLM evaluation", "Agent traces"],
+        ai: true,
+        liveUrl: "https://gusanchefullstack.github.io/campaign-budget-agent/",
+        repoUrl: "https://github.com/gusanchefullstack/campaign-budget-agent",
+      },
+      {
+        number: "07",
         name: "Nelson",
         descriptor: "Full-stack personal budgeting",
         thesis:
@@ -680,6 +704,16 @@ export const content: SiteContent = {
         kind: "fullstack",
         image: "/projects/jobpilot.png",
         repoUrl: "https://github.com/gusanchefullstack/jobpilot",
+      },
+      {
+        title: "Campaign Budget Agent — AI Ad-Budget Allocation",
+        description:
+          "An AI agent built for HackerRank Orchestrate (December 2026) that decides where a marketing client's next ad budget should go. For each of 500 requests it reads delivery, outcome, spend-limit and A/B-test evidence from SQLite up to the request's cutoff date. Claude Opus 5.5 parses the request and writes the rationale, while a deterministic Python planner makes the allocation: eligible audiences only, a secondary metric limit, scope and ad spend caps, and ranking by the client's objective. An independent evaluator re-derives every number with its own SQL (500/500 pass; 37/37 worked plans matched), and the whole run cost about $13 through the Message Batches API. A static Decision Explorer shows every decision, its evidence and the agent trace step by step.",
+        tags: ["AI", "Python", "Claude", "SQLite", "LLM evaluation"],
+        kind: "fullstack",
+        image: "/projects/campaign-budget-agent.png",
+        liveUrl: "https://gusanchefullstack.github.io/campaign-budget-agent/",
+        repoUrl: "https://github.com/gusanchefullstack/campaign-budget-agent",
       },
       {
         title: "Nelson — Personal Budget App",
