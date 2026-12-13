@@ -13,6 +13,7 @@
   --color-decor: var(--decor);
   --color-onaccent: var(--onaccent);
   --color-danger: var(--danger);
+  --shadow-illustration: 0 4px 6px color-mix(in srgb, var(--decor) calc(var(--illustration-shadow-opacity) * 100%), transparent);
 }
 
 @layer base {
@@ -28,6 +29,7 @@
     --decor: #449dd1;
     --onaccent: #0e0e52;
     --danger: #ffb5c8;
+    --illustration-shadow-opacity: .28;
     color-scheme: dark;
   }
 
@@ -43,6 +45,7 @@
     --decor: #449dd1;
     --onaccent: #f5f8fc;
     --danger: #a01e42;
+    --illustration-shadow-opacity: .22;
     color-scheme: light;
   }
 

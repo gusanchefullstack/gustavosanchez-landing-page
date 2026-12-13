@@ -5,26 +5,53 @@ import type { Post } from '@/lib/devto'
 import { Icon } from './icons'
 import { Tags, TextLink, overline, panel, text } from './ui'
 
+function LayerAiCube() {
+  return (
+    <g>
+      <path d="M0-10 30 0 0 10-30 0Z" stroke="var(--decor)" strokeWidth="1" />
+      <g filter="url(#exploded-cube-shadow)">
+        <path d="M-22-17 0-10V7L-22 0Z" fill="var(--panel)" />
+        <path d="M0-10 22-17V0L0 7Z" fill="var(--tint)" />
+        <path d="M0-24 22-17 0-10-22-17Z" fill="var(--page)" />
+      </g>
+      <text transform="translate(11 -5) skewY(-18)" y="3.5" textAnchor="middle" fontSize="10" fontWeight="700" fill="var(--accent)" stroke="none">AI</text>
+    </g>
+  )
+}
+
+const layers: { y: number; label: string; width?: number }[] = [{ y: 254, label: 'Infrastructure', width: 70 }, { y: 158, label: 'Application' }, { y: 62, label: 'Interface' }]
+
+/** Hero artwork: interface, application and infrastructure layers, each with an AI cube at its center. */
 export function Blueprint() {
   return (
-    <figure aria-hidden="true" className="relative hidden aspect-square w-full max-w-[340px] self-center justify-self-end md:block">
-      <svg viewBox="0 0 340 340" className="h-full w-full" fill="none">
+    <figure className="relative mx-auto w-full max-w-[340px] self-center md:mx-0 md:justify-self-end">
+      <svg role="img" aria-label="Three layers—interface, application, and infrastructure—each with an AI cube at its center." viewBox="0 0 340 340" className="block aspect-square w-full font-sans" fill="none">
         <defs>
-          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2"><path d="M24 0H0V24" stroke="var(--line)" strokeWidth="1" /></pattern>
-          <radialGradient id="wash"><stop stopColor="var(--decor)" stopOpacity=".17" /><stop offset="1" stopColor="var(--decor)" stopOpacity="0" /></radialGradient>
+          <pattern id="exploded-grid" width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2">
+            <rect width="24" height="24" fill="var(--page)" />
+            <path d="M24 0H0V24" stroke="var(--line)" />
+          </pattern>
+          <filter id="exploded-layer-shadow" x="-15%" y="-20%" width="135%" height="150%" colorInterpolationFilters="sRGB">
+            <feDropShadow dx="0" dy="4" stdDeviation="3" style={{ floodColor: 'var(--decor)', floodOpacity: 'var(--illustration-shadow-opacity)' }} />
+          </filter>
+          <filter id="exploded-cube-shadow" x="-25%" y="-25%" width="160%" height="175%" colorInterpolationFilters="sRGB">
+            <feDropShadow dx="0" dy="2" stdDeviation="1.5" style={{ floodColor: 'var(--decor)', floodOpacity: 'var(--illustration-shadow-opacity)' }} />
+          </filter>
         </defs>
-        <rect x="2" y="2" width="336" height="336" fill="url(#grid)" stroke="var(--line)" />
-        <circle cx="170" cy="170" r="148" fill="url(#wash)" />
-        <g stroke="var(--decor)" strokeWidth="1" opacity=".6"><circle cx="170" cy="170" r="112" /><circle cx="170" cy="170" r="80" strokeDasharray="3 5" /><path d="M170 15v310M15 170h310M53 53l234 234M53 287 287 53" strokeDasharray="3 6" /></g>
-        <g stroke="var(--accent)" strokeWidth="1.35">
-          <path d="m170 83 81 46v82l-81 46-81-46v-82l81-46Zm-81 46 81 47 81-47m-81 47v81m0-174v81m-81 47 81-47 81 47" />
-          <path d="m170 119 47 27v48l-47 27-47-27v-48l47-27Z" fill="var(--page)" fillOpacity=".8" />
-          <path d="m123 146 47 27 47-27m-47 27v48" />
-          <path d="M2 18V2h16m304 0h16v16M2 322v16h16m304 0h16v-16" />
+        <rect x="2" y="2" width="336" height="336" fill="url(#exploded-grid)" stroke="var(--line)" />
+        <path d="M2 18V2h16m304 0h16v16M2 322v16h16m304 0h16v-16" stroke="var(--accent)" strokeWidth="1.35" />
+        <g stroke="var(--accent)" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+          {layers.map(({ y, label, width }) => (
+            <g key={label}>
+              <path d={`M170 ${y - 30} 264 ${y}v24l-94 30-94-30v-24Z`} fill="url(#exploded-grid)" filter="url(#exploded-layer-shadow)" />
+              <g transform={`translate(170 ${y})`}>
+                <path d="m-94 0 94 30L94 0M0 30v24" />
+                <text transform="translate(-47 27) skewY(18)" y="4" textAnchor="middle" fontSize="13" fontWeight="700" style={{ fontVariantCaps: 'all-small-caps' }} textLength={width} lengthAdjust={width ? 'spacingAndGlyphs' : undefined} stroke="none" fill="var(--accent)">{label}</text>
+                <LayerAiCube />
+              </g>
+            </g>
+          ))}
         </g>
-        <g fill="var(--accent)">{[[170, 83], [251, 129], [251, 211], [170, 257], [89, 211], [89, 129], [170, 173]].map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="3" />)}</g>
-        <text x="14" y="25" fill="var(--quiet)" fontSize="12" letterSpacing="1.6">SYSTEM / 01</text>
-        <text x="326" y="321" textAnchor="end" fill="var(--quiet)" fontSize="12" letterSpacing="1.6">FIG. 01</text>
       </svg>
     </figure>
   )

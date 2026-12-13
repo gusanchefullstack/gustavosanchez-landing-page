@@ -55,7 +55,7 @@ export const home = {
   ] as [string, string][],
 }
 
-export type ProcessStage = { id: string; label: string; brands: Brand[]; description: string; highlight?: boolean; icon?: IconName }
+export type ProcessStage = { id: string; label: string; brands: Brand[]; description: string; icon?: IconName }
 
 /** "My process" diagram: spec → two parallel design tracks → build → verify → ship. */
 export const process = {
@@ -69,7 +69,7 @@ export const process = {
   delivery: [
     { id: '03 / Build', label: 'Claude Code', brands: ['claudecode', 'modelcontextprotocol'], description: 'Bring both designs together in code and review the implementation.' },
     { id: '04 / Verify', label: 'Test', brands: ['vitest'], description: 'Verify that the implementation behaves as intended.' },
-    { id: '05 / Ship', label: 'Deployment in Production', brands: ['vercel', 'amazonaws', 'googlecloud'], description: 'Ship to Vercel, AWS, or Google Cloud.', highlight: true },
+    { id: '05 / Ship', label: 'Deployment in Production', brands: ['vercel', 'amazonaws', 'googlecloud'], description: 'Ship to Vercel, AWS, or Google Cloud.' },
   ] as ProcessStage[],
 }
 
