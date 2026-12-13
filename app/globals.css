@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-raleway), 'Raleway', sans-serif;
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-tint: var(--tint);
+  --color-ink: var(--ink);
+  --color-sub: var(--sub);
+  --color-quiet: var(--quiet);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-decor: var(--decor);
+  --color-onaccent: var(--onaccent);
+  --color-danger: var(--danger);
+}
+
+@layer base {
+  :root {
+    --page: #0e0e52;
+    --panel: #150578;
+    --tint: #151563;
+    --ink: #f5f8fc;
+    --sub: #d6e2f0;
+    --quiet: #a9bdd6;
+    --line: #23316e;
+    --accent: #78c0e0;
+    --decor: #449dd1;
+    --onaccent: #0e0e52;
+    --danger: #ffb5c8;
+    color-scheme: dark;
+  }
+
+  :root[data-theme='light'] {
+    --page: #f5f8fc;
+    --panel: #fff;
+    --tint: #e6f1f9;
+    --ink: #0e0e52;
+    --sub: #150578;
+    --quiet: #53537f;
+    --line: #cad6e8;
+    --accent: #192bc2;
+    --decor: #449dd1;
+    --onaccent: #f5f8fc;
+    --danger: #a01e42;
+    color-scheme: light;
+  }
+
+  body { background: var(--page); color: var(--ink); }
+
+  @media print {
+    :root, :root[data-theme='light'] {
+      --page: #fff;
+      --panel: #fff;
+      --tint: #f5f8fc;
+      --ink: #0e0e52;
+      --sub: #150578;
+      --quiet: #53537f;
+      --line: #cad6e8;
+      --accent: #192bc2;
+      color-scheme: light;
+    }
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
