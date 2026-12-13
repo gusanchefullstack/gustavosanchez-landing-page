@@ -92,7 +92,8 @@ export function Shot({ name, variant, image, large = false }: { name: string; va
   )
 }
 
-export function ArtifactCard({ artifact: a, index, compact = false }: { artifact: Artifact; index: number; compact?: boolean }) {
+/** `writeUp`: URL slug of the project's DEV post, from getWriteUps(). */
+export function ArtifactCard({ artifact: a, index, compact = false, writeUp }: { artifact: Artifact; index: number; compact?: boolean; writeUp?: string }) {
   const href = `/artifacts/${a.slug}`
   return (
     <article className={`${panel} min-w-0 ${compact ? 'flex flex-col p-5 md:p-6' : 'grid items-start gap-6 p-5 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:p-6 lg:grid-cols-[1.45fr_1fr] lg:gap-8 lg:p-8'}`}>
@@ -120,7 +121,7 @@ export function ArtifactCard({ artifact: a, index, compact = false }: { artifact
             <>
               {a.live ? <TextLink to={a.live} external icon="external">Live</TextLink> : a.live === '' && <span className="self-center text-sm text-quiet">Live · URL pending</span>}
               <TextLink to={a.source} external icon="external">Source</TextLink>
-              {a.writeUp && <TextLink to={`/writing/${a.writeUp}`}>Write-up</TextLink>}
+              {writeUp && <TextLink to={`/writing/${writeUp}`}>Write-up</TextLink>}
             </>
           )}
         </div>
