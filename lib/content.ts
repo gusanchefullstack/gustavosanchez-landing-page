@@ -84,8 +84,6 @@ export type Artifact = {
   tags: string[]
   /** undefined: no live link shown; '' : "Live · URL pending"; URL: Live link */
   live?: string
-  /** slug of the related post, if there is a write-up */
-  writeUp?: string
   /** caption/alt name for the screenshot */
   shot: string
   /** screenshot in /public */
@@ -117,7 +115,7 @@ export const artifacts: Artifact[] = [
     slug: 'voice-profile-onboarding', image: '/projects/voice-profile-onboarding.png', source: 'https://github.com/gusanchefullstack/voice-profile-onboarding', title: 'Voice Profile Onboarding', descriptor: 'Voice AI onboarding experiment', metric: '−70%', label: 'voice cost per user ($0.53 → $0.16)',
     summary: 'A two-minute voice conversation replaces a long signup form and becomes a structured profile with nearby providers.',
     proof: ['2.0 min average call, down from 5.5', '25 location-aware suggestions per user'], tags: ['AI', 'Next.js 16', 'TypeScript', 'Claude', 'ElevenLabs', 'Google Maps', 'PostgreSQL'],
-    writeUp: 'voice-profile-onboarding', shot: 'Voice profile',
+    shot: 'Voice profile',
     challenge: 'Capture a household profile without a long signup form, and keep the voice cost per user low.',
     approach: 'A conversational voice agent built with Claude and ElevenLabs captures the profile in a two-minute call and returns 25 location-matched provider recommendations through the Google Maps API. Optimizing prompt orchestration and turn-taking cut the cost per user from $0.53 to $0.16 and the average call from 5.5 to 2.0 minutes.',
   },
@@ -125,7 +123,7 @@ export const artifacts: Artifact[] = [
     slug: 'idiomsmastergirl', image: '/projects/idioms-master-girl.png', source: 'https://github.com/gusanchefullstack/idioms-master-girl', title: 'IdiomsMasterGirl', descriptor: 'Local-first AI idiom coach', metric: '0', label: 'recordings leave the laptop',
     summary: 'A patient English practice partner with a local AI tutor and speech recognition, built for my wife.',
     proof: ['2 speech scores per attempt', '30-day progress chart and daily streak'], tags: ['AI', 'SDD', 'Next.js 16', 'TypeScript', 'Python', 'FastAPI', 'SQLite', 'Ollama'],
-    writeUp: 'patient-english-idiom-coach', shot: 'Daily idiom',
+    shot: 'Daily idiom',
     challenge: 'Give an A2 English learner daily speaking practice with pronunciation feedback, without voice recordings ever leaving the laptop.',
     approach: 'An offline-capable app running local inference: Gemma 4 on Ollama for AI-graded sentence feedback, and faster-whisper with per-word confidence scoring for word-level pronunciation scores. Zero data egress for voice recordings.',
   },

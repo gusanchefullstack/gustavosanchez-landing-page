@@ -3,9 +3,10 @@ import { Portrait } from '@/components/portrait'
 import { ProcessFlow } from '@/components/process-flow'
 import { SectionHead, overline, text, titleStyle, wrap } from '@/components/ui'
 import { artifacts, home, site } from '@/lib/content'
-import { getPosts } from '@/lib/devto'
+import { getPosts, getWriteUps } from '@/lib/devto'
 
 export default async function AboutPage() {
+  const writeUps = await getWriteUps()
   return (
     <main id="main" className={`${wrap} pt-12 pb-16 md:pt-16 md:pb-24`}>
       <section className="grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,30%)] lg:grid-cols-[1fr_340px] lg:gap-12">
@@ -42,7 +43,7 @@ export default async function AboutPage() {
       </section>
       <section className="mt-12 md:mt-16">
         <SectionHead id="01 / Selected work" title="Featured artifacts" link="See all artifacts" to="/artifacts" />
-        <div className="grid gap-4 md:grid-cols-3">{artifacts.slice(0, 3).map((a, i) => <ArtifactCard key={a.slug} artifact={a} index={i} compact />)}</div>
+        <div className="grid gap-4 md:grid-cols-3">{artifacts.slice(0, 3).map((a, i) => <ArtifactCard key={a.slug} artifact={a} index={i} compact writeUp={writeUps[a.slug]} />)}</div>
       </section>
       <section className="mt-12 md:mt-16">
         <SectionHead id="02 / Field notes" title="Latest writing" link="Read all writing" to="/writing" />

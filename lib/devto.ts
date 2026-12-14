@@ -66,3 +66,10 @@ export async function getPost(slug: string): Promise<FullPost | undefined> {
   const a = await dev<DevArticle>(`/articles/${match.id}`)
   return { ...toPost(a, a.tags), markdown: a.body_markdown }
 }
+
+/** Project slug → URL slug of its newest DEV write-up (from postProjects in content.ts). */
+export async function getWriteUps(): Promise<Record<string, string>> {
+  const writeUps: Record<string, string> = {}
+  for (const post of await getPosts()) if (post.artifact && !writeUps[post.artifact]) writeUps[post.artifact] = post.slug
+  return writeUps
+}
