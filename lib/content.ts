@@ -109,7 +109,7 @@ export const artifacts: Artifact[] = [
     proof: ['37/37 reference plans matched exactly', '$0.026 model cost per request'], tags: ['AI', 'Python', 'Claude', 'Message Batches API', 'SQLite', 'LLM evaluation'],
     live: 'https://gusanchefullstack.github.io/campaign-budget-agent/', shot: 'Allocation overview',
     challenge: "Allocate ad budgets for 500 client requests across 30 brands for HackerRank Orchestrate (December 2026), using only the delivery, outcome and A/B-test evidence available by each request's cutoff date.",
-    approach: "Separate judgment from money. Claude parses each request and writes the rationale, a deterministic Python planner enforces eligibility, metric limits and spend caps, and an independent SQL evaluator re-derives every number. All 500 decisions ran through the Message Batches API for about $13, with each decision's evidence and step-by-step agent trace published in a Decision Explorer.",
+    approach: "Claude makes the judgment calls and deterministic code handles the money. Claude parses each request and writes the rationale, a Python planner enforces eligibility, metric limits and spend caps, and an independent SQL evaluator re-derives every number. All 500 decisions ran through the Message Batches API for about $13, with each decision's evidence and step-by-step agent trace published in a Decision Explorer.",
   },
   {
     slug: 'voice-profile-onboarding', image: '/projects/voice-profile-onboarding.png', source: 'https://github.com/gusanchefullstack/voice-profile-onboarding', title: 'Voice Profile Onboarding', descriptor: 'Voice AI onboarding experiment', metric: '−70%', label: 'voice cost per user ($0.53 → $0.16)',
@@ -125,11 +125,11 @@ export const artifacts: Artifact[] = [
     proof: ['2 speech scores per attempt', '30-day progress chart and daily streak'], tags: ['AI', 'SDD', 'Next.js 16', 'TypeScript', 'Python', 'FastAPI', 'SQLite', 'Ollama'],
     shot: 'Daily idiom',
     challenge: 'Give an A2 English learner daily speaking practice with pronunciation feedback, without voice recordings ever leaving the laptop.',
-    approach: 'An offline-capable app running local inference: Gemma 4 on Ollama for AI-graded sentence feedback, and faster-whisper with per-word confidence scoring for word-level pronunciation scores. Zero data egress for voice recordings.',
+    approach: 'An offline-capable app running local inference: Gemma 4 on Ollama for AI-graded sentence feedback, and faster-whisper with per-word confidence scoring for word-level pronunciation scores. Voice recordings never leave the machine.',
   },
   {
-    slug: 'fx-checker', image: '/projects/fx-checker.png', source: 'https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker', title: 'FX Checker', descriptor: 'Tested currency intelligence', metric: '121', label: 'automated tests',
-    summary: 'A currency converter grown into a resilient research tool with rate history, comparisons, favorites and CSV export.',
+    slug: 'fx-checker', image: '/projects/fx-checker.png', source: 'https://github.com/gusanchefullstack/fsdev-foreign-exchange-checker', title: 'FX Checker', descriptor: 'Tested currency research tool', metric: '121', label: 'automated tests',
+    summary: 'A currency converter that grew into a research tool with rate history, comparisons, favorites and CSV export.',
     proof: ['100 Lighthouse accessibility score', '5 years of rate history'], tags: ['SDD', 'React 19', 'TypeScript', 'Vitest', 'Testing Library'],
     live: 'https://fsdev-foreign-exchange-checker.vercel.app', shot: 'Currency dashboard',
     challenge: 'Turn a simple currency converter into a reliable research tool.',
@@ -172,13 +172,13 @@ export const experience: Experience[] = [
 
 export const curriculum = {
   intro: 'AI Software Engineer · San Francisco, CA · U.S. Permanent Resident (no sponsorship required)',
-  summary: 'AI and full-stack software engineer building and shipping production generative AI web applications with TypeScript, React, Next.js, Node.js, Python and PostgreSQL. Shipped 20+ applications in 2026 featuring LLM APIs, structured outputs, tool-calling agents, voice AI pipelines and open-weight models, including a production AI speaking coach with 86% active user engagement and a voice agent that cut per-user inference costs by 70%. Combines hands-on, test-driven engineering with 17 years of enterprise cloud and SaaS experience at Microsoft and Genesys.',
+  summary: 'AI and full-stack software engineer building and shipping production generative AI web applications with TypeScript, React, Next.js, Node.js, Python and PostgreSQL. Shipped 20+ applications in 2026 that use LLM APIs, structured outputs, tool-calling agents, voice AI pipelines and open-weight models, including a production AI speaking coach with 86% active user engagement and a voice agent that cut per-user inference costs by 70%. Combines hands-on, test-driven engineering with 17 years of enterprise cloud and SaaS experience at Microsoft and Genesys.',
   education: [
-    'Master of Business Administration (MBA) — EADA Business School (Spain) & CENTRUM PUCP (Peru)',
-    'B.E., Electronic and Telecommunications Engineering — Universidad del Cauca, Colombia',
+    'Master of Business Administration (MBA), EADA Business School (Spain) & CENTRUM PUCP (Peru)',
+    'B.E., Electronic and Telecommunications Engineering, Universidad del Cauca, Colombia',
   ],
   certifications: [
-    'AWS Certified AI Practitioner (2026) · AWS Certified Cloud Practitioner (2026) · Building Generative and Agentic AI Products — Stanford Continuing Studies (2026) · Google Cloud Digital Leader (2024) · Microsoft Azure Fundamentals',
+    'AWS Certified AI Practitioner (2026) · AWS Certified Cloud Practitioner (2026) · Building Generative and Agentic AI Products, Stanford Continuing Studies (2026) · Google Cloud Digital Leader (2024) · Microsoft Azure Fundamentals',
     'Languages: English (professional), Spanish (native)',
   ],
   /** The downloadable résumé in /public */
@@ -190,7 +190,7 @@ export const contact = {
   formNote: 'Messages go straight to my inbox.',
   successMessage: 'Thanks, your message was sent. I’ll get back to you soon.',
   errorMessage: 'Sorry, your message could not be sent. Please try again, or reach me on LinkedIn.',
-  intro: "I'm looking for a full-stack AI engineering role where product judgment, customer context and rigorous delivery all matter. Tell me what you are trying to ship.",
+  intro: "I'm looking for a full-stack AI engineering role where product judgment and customer context count as much as careful delivery. Tell me what you are trying to ship.",
   availability: 'Open to full-time roles',
 }
 

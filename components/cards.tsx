@@ -25,7 +25,7 @@ const layers: { y: number; label: string; width?: number }[] = [{ y: 254, label:
 export function Blueprint() {
   return (
     <figure className="relative mx-auto w-full max-w-[340px] self-center md:mx-0 md:justify-self-end">
-      <svg role="img" aria-label="Three layers—interface, application, and infrastructure—each with an AI cube at its center." viewBox="0 0 340 340" className="block aspect-square w-full font-sans" fill="none">
+      <svg role="img" aria-label="Three layers (interface, application and infrastructure), each with an AI cube at its center." viewBox="0 0 340 340" className="block aspect-square w-full font-sans" fill="none">
         <defs>
           <pattern id="exploded-grid" width="24" height="24" patternUnits="userSpaceOnUse" x="2" y="2">
             <rect width="24" height="24" fill="var(--page)" />
@@ -116,7 +116,7 @@ export function ArtifactCard({ artifact: a, index, compact = false, writeUp }: {
           </>
         )}
         <div className="mt-auto flex flex-wrap gap-x-5 pt-3">
-          <TextLink to={href}>Deep dive</TextLink>
+          <TextLink to={href}>Case study</TextLink>
           {!compact && (
             <>
               {a.live ? <TextLink to={a.live} external icon="external">Live</TextLink> : a.live === '' && <span className="self-center text-sm text-quiet">Live · URL pending</span>}
