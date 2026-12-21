@@ -10,7 +10,7 @@ export const site = {
   location: 'San Francisco, CA',
   url: 'https://www.gustavosanchez.dev',
   defaultTitle: 'Gustavo Sanchez · Full-stack AI Software Engineer',
-  description: 'Full-stack AI Software Engineer in San Francisco. I turn product ambiguity into shipped AI systems.',
+  description: 'Full-stack AI Software Engineer in San Francisco. I build AI apps and ship them to production.',
   availability: 'Open to full-stack AI engineering roles',
   /** Formspree form that delivers contact messages to Gustavo's inbox (same form the previous site used). */
   contactEndpoint: 'https://formspree.io/f/xwkjerpe',
@@ -40,8 +40,8 @@ export const devSocial = socials[4]
 
 export const home = {
   overline: 'Portfolio / 01',
-  headline: 'I turn product ambiguity into',
-  headlineAccent: 'shipped AI systems.',
+  headline: 'I build full-stack AI apps',
+  headlineAccent: 'and ship them to production.',
   aboutLabel: 'About me',
   about: [
     'I’m a full-stack software engineer in San Francisco. I build and ship AI apps with Next.js, React, TypeScript and Node.js, mostly on Vercel. My work includes LLM APIs, AI agents with tool calling, and open-weight models like Gemma and gpt-oss. I started my career as a telecom engineer and spent the last several years in enterprise software sales at Microsoft and Genesys.',
