@@ -50,7 +50,7 @@ export const home = {
   ],
   stats: [
     ['20+', 'Software projects shipped in 2026'],
-    ['5', 'AI products shipped: LLM agents, voice pipelines and open-weight models'],
+    ['6', 'AI products shipped: LLM agents, voice pipelines and open-weight models'],
     ['86%', 'Active learners on EnglishChunks.guru, my production AI coach'],
   ] as [string, string][],
 }
@@ -110,6 +110,14 @@ export const artifacts: Artifact[] = [
     live: 'https://gusanchefullstack.github.io/campaign-budget-agent/', shot: 'Allocation overview',
     challenge: "Allocate ad budgets for 500 client requests across 30 brands for HackerRank Orchestrate (December 2026), using only the delivery, outcome and A/B-test evidence available by each request's cutoff date.",
     approach: "Claude makes the judgment calls and deterministic code handles the money. Claude parses each request and writes the rationale, a Python planner enforces eligibility, metric limits and spend caps, and an independent SQL evaluator re-derives every number. All 500 decisions ran through the Message Batches API for about $13, with each decision's evidence and step-by-step agent trace published in a Decision Explorer.",
+  },
+  {
+    slug: 'budgety', image: '/projects/budgety.png', source: 'https://github.com/gusanchefullstack/budgety-fstack', title: 'Budgety', descriptor: 'AI-assisted personal budgeting', metric: '167/167', label: 'acceptance criteria verified by tests',
+    summary: 'A multi-currency budgeting app that reads your bank statements, matches each transaction to your plan, and shows whether you will reach your savings goal.',
+    proof: ['630+ automated tests', '5 AI agents with no database access'], tags: ['AI', 'SDD', 'Next.js 16', 'TypeScript', 'Claude', 'PostgreSQL', 'Vitest'],
+    live: 'https://budgety.gustavosanchez.dev', shot: 'Budget dashboard',
+    challenge: 'Take the tedious work out of keeping a budget across countries and currencies, without letting AI change financial records on its own.',
+    approach: 'Five Claude agents read statements, draft budgets, suggest where transactions belong and write the weekly analysis. Code does the arithmetic, and nothing the AI reads or suggests changes a record until the user approves it. The agents run as separate services that receive text and return structured answers. Every outside vendor has a fake version, so the full test suite runs without paying for AI calls.',
   },
   {
     slug: 'voice-profile-onboarding', image: '/projects/voice-profile-onboarding.png', source: 'https://github.com/gusanchefullstack/voice-profile-onboarding', title: 'Voice Profile Onboarding', descriptor: 'Voice AI onboarding experiment', metric: '−70%', label: 'voice cost per user ($0.53 → $0.16)',
