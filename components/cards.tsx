@@ -1,7 +1,8 @@
 import Image from 'next/image'
 import NextLink from 'next/link'
-import { pad, type Artifact } from '@/lib/content'
+import { pad, type Artifact, type ProjectVideo } from '@/lib/content'
 import type { Post } from '@/lib/devto'
+import { VideoThumbnail } from './video-thumbnail'
 import { Icon } from './icons'
 import { Tags, TextLink, overline, panel, text } from './ui'
 
@@ -57,8 +58,9 @@ export function Blueprint() {
   )
 }
 
-/** Product screenshot in the design's browser-window frame. Without `image`, shows the illustrative mini-visual (`variant` 0–5). */
-export function Shot({ name, variant, image, large = false }: { name: string; variant: number; image?: string; large?: boolean }) {
+/** Product screenshot in the design's browser-window frame. Without `image`, shows the illustrative mini-visual (`variant` 0–5). With `video`, the demo's thumbnail takes the screenshot's place. */
+export function Shot({ name, variant, image, video, large = false }: { name: string; variant: number; image?: string; video?: ProjectVideo; large?: boolean }) {
+  const sizes = large ? '(min-width: 1024px) 768px, 100vw' : '(min-width: 768px) 420px, 100vw'
   return (
     <figure className={`relative flex items-center justify-center overflow-hidden rounded-lg border border-line bg-tint p-5 ${large ? 'min-h-[260px] sm:min-h-[390px] sm:p-12' : 'min-h-[190px]'}`} aria-label={image ? undefined : `${name} illustrative screenshot placeholder`}>
       <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(to_right,var(--line)_1px,transparent_1px),linear-gradient(to_bottom,var(--line)_1px,transparent_1px)] bg-[size:20px_20px] opacity-50" />
@@ -67,8 +69,10 @@ export function Shot({ name, variant, image, large = false }: { name: string; va
           <i className="size-1.5 rounded-full bg-accent" /><i className="size-1.5 rounded-full bg-decor" /><i className="size-1.5 rounded-full bg-line" />
           <span className="ml-auto truncate pl-3 text-xs font-semibold">{image ? name : 'UI PREVIEW'}</span>
         </div>
-        {image ? (
-          <Image src={image} alt={`${name} screenshot`} width={1440} height={900} sizes={large ? '(min-width: 1024px) 768px, 100vw' : '(min-width: 768px) 420px, 100vw'} className="aspect-[16/10] w-full object-cover object-top" />
+        {video ? (
+          <VideoThumbnail name={name} video={video} sizes={sizes} />
+        ) : image ? (
+          <Image src={image} alt={`${name} screenshot`} width={1440} height={900} sizes={sizes} className="aspect-[16/10] w-full object-cover object-top" />
         ) : (
           <div className={`grid gap-3 p-4 ${large ? 'sm:p-8' : ''}`}>
             <p className="break-words text-sm font-bold text-ink">{name}</p>
@@ -97,7 +101,7 @@ export function ArtifactCard({ artifact: a, index, compact = false, writeUp }: {
   const href = `/artifacts/${a.slug}`
   return (
     <article className={`${panel} min-w-0 ${compact ? 'flex flex-col p-5 md:p-6' : 'grid items-start gap-6 p-5 md:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] md:p-6 lg:grid-cols-[1.45fr_1fr] lg:gap-8 lg:p-8'}`}>
-      {!compact && <div className="md:col-start-2 md:row-start-1"><Shot name={a.title} variant={index} image={a.image} /></div>}
+      {!compact && <div className="md:col-start-2 md:row-start-1"><Shot name={a.title} variant={index} image={a.image} video={a.video} /></div>}
       <div className={`flex flex-col ${compact ? 'h-full' : 'md:col-start-1 md:row-start-1'}`}>
         {compact && <p className={`${overline} mb-5 flex items-center justify-between text-quiet`}><span>/{pad(index + 1)}</span><Icon name="code" size={18} /></p>}
         <p className="text-4xl leading-none font-bold tracking-tight text-accent">{a.metric}</p>
