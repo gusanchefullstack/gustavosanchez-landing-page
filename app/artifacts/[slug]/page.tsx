@@ -31,7 +31,7 @@ export default async function ArtifactPage({ params }: PageProps<'/artifacts/[sl
           <ButtonLink to={a.source} variant="secondary" icon="code">Browse source</ButtonLink>
         </div>
       </div>
-      <Shot name={a.title} variant={index} image={a.image} large />
+      <Shot name={a.title} variant={index} image={a.image} video={a.video} large />
       <div className="mt-10 grid max-w-[68ch] gap-8">
         {[['Challenge', a.challenge], ['Approach', a.approach], ['Outcome', a.summary]].map(([heading, copy]) => (
           <section key={heading}><h2 className="mb-2 text-2xl font-bold">{heading}</h2><p className={text}>{copy}</p></section>
