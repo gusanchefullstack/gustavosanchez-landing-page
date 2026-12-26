@@ -121,7 +121,7 @@ export const artifacts: Artifact[] = [
     summary: 'A multi-currency budgeting app that imports transactions from bank statements or the Plaid API (Sandbox for now), matches each transaction to your plan, and shows whether you will reach your savings goal.',
     proof: ['630+ automated tests', '5 AI agents with no database access'], tags: ['AI', 'SDD', 'Next.js 16', 'TypeScript', 'Claude', 'Plaid', 'PostgreSQL', 'Vitest'],
     live: 'https://budgety.gustavosanchez.dev', shot: 'Budget dashboard',
-    video: { src: '/videos/budgety-demo.mp4', poster: '/videos/budgety-demo.jpg', captions: '/videos/budgety-demo.vtt', length: '6:34' },
+    video: { src: '/videos/budgety-demo.mp4', poster: '/videos/budgety-demo.jpg', captions: '/videos/budgety-demo.vtt', length: '6:41' },
     challenge: 'Take the tedious work out of keeping a budget across countries and currencies, without letting AI change financial records on its own.',
     approach: 'Five Claude agents read statements, draft budgets, suggest where transactions belong and write the weekly analysis. Code does the arithmetic, and nothing the AI reads or suggests changes a record until the user approves it. The agents run as separate services that receive text and return structured answers. Bank connections use the Plaid API, currently in Sandbox with test banks: Plaid Link connects up to five banks, access tokens are encrypted, and up to 12 months of transactions go through the same review step as statements. Every outside vendor has a fake version, so the full test suite runs without paying for AI calls.',
   },
